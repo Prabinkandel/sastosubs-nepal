@@ -48,33 +48,31 @@
     } catch (e) {}
   }
 
-  // 1. Theme Toggle
+  // 1. Theme Toggle (Always defaults to OG Cream light theme; switches to dark only on user click)
   (function initTheme() {
     var root = document.documentElement;
     var btn = document.getElementById("themeToggle");
-    var mq = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
 
     function currentTheme() {
-      var saved = root.getAttribute("data-theme");
-      if (saved === "dark" || saved === "light") return saved;
-      return mq && mq.matches ? "dark" : "light";
+      return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
     }
     function syncBtn() {
       if (!btn) return;
       var dark = currentTheme() === "dark";
       btn.innerHTML = dark ? SUN_SVG : MOON_SVG;
-      btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
-      btn.setAttribute("title", dark ? "Switch to light mode" : "Switch to dark mode");
+      btn.setAttribute("aria-label", dark ? "Switch to cream light theme" : "Switch to dark theme");
+      btn.setAttribute("title", dark ? "Switch to cream light theme" : "Switch to dark theme");
     }
     try {
       var stored = localStorage.getItem("ssTheme");
-      if (stored === "dark" || stored === "light") root.setAttribute("data-theme", stored);
+      if (stored === "dark") root.setAttribute("data-theme", "dark");
     } catch (e) {}
     syncBtn();
     if (btn) {
       btn.addEventListener("click", function () {
         var next = currentTheme() === "dark" ? "light" : "dark";
-        root.setAttribute("data-theme", next);
+        if (next === "dark") root.setAttribute("data-theme", "dark");
+        else root.removeAttribute("data-theme");
         try { localStorage.setItem("ssTheme", next); } catch (e) {}
         syncBtn();
       });
