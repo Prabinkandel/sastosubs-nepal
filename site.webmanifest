@@ -1,0 +1,22 @@
+{
+  "name": "SastoSubs Nepal — Cheapest Subscriptions in Nepal",
+  "short_name": "SastoSubs NP",
+  "description": "Cheapest genuine subscriptions in Nepal: Netflix 4K Rs 299, Prime Video Rs 99, Spotify Rs 300, ChatGPT Plus Rs 650. Pay with eSewa, Khalti or Bank QR.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF7F2",
+  "theme_color": "#141B2E",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
