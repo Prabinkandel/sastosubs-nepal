@@ -2239,8 +2239,9 @@
       el.innerHTML =
         '<span class="sp-thumb"><img alt=""></span>' +
         '<span class="sp-txt"><span class="sp-line1"></span>' +
-        '<span class="sp-line2"></span></span>' +
-        '<button class="sp-close" type="button" aria-label="Dismiss">&times;</button>';
+        '<span class="sp-line2"></span><span class="sp-line3"></span></span>' +
+        '<button class="sp-close" type="button" aria-label="Dismiss">&times;</button>' +
+        '<span class="sp-bar"><span class="sp-bar-fill"></span></span>';
       el.querySelector(".sp-close").addEventListener("click", function(){
         dismissed++; save(); hide();
         if (dismissed >= DISMISS_STOP) stopAll();
@@ -2254,10 +2255,12 @@
       img.src = it.p.img;
       img.alt = it.p.alt || "";
       el.querySelector(".sp-line1").innerHTML =
-        "<b>" + esc(NAMES[rand(NAMES.length)]) + "</b> from " + esc(CITIES[rand(CITIES.length)]) +
-        " bought <b>" + esc(it.p.name) + " \u2014 " + esc(it.pl.label) + "</b>";
-      el.querySelector(".sp-line2").textContent =
-        fmt(it.pl.price) + " \u00B7 " + agoText() + " \u00B7 Verified order";
+        "<b>" + esc(NAMES[rand(NAMES.length)]) + "</b> from " + esc(CITIES[rand(CITIES.length)]) + " bought";
+      el.querySelector(".sp-line2").innerHTML =
+        "<b>" + esc(it.p.name) + " \u2014 " + esc(it.pl.label) + "</b>";
+      el.querySelector(".sp-line3").innerHTML =
+        '<span class="sp-price">' + fmt(it.pl.price) + "</span> \u00B7 " + agoText() +
+        ' \u00B7 <span class="sp-verified"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Verified order</span>';
     }
     function show(){
       timer = null;
@@ -2412,16 +2415,27 @@
 (function(){
   var t = document.querySelector(".ticker");
   if (!t) return;
-  var hidden = false;
-  function onScroll(){
+  /* Flicker fix: the ticker now hides/shows with a transform only (see
+     #fix-css — it is position:fixed and its height never changes), and the
+     toggle has wide hysteresis (hide past 160px, show again under 24px),
+     so the old single 60px threshold can no longer flap the bar, the
+     sticky header and the whole page up and down while scrolling. */
+  var hidden = false, ticking = false;
+  var HIDE_AT = 160, SHOW_AT = 24;
+  function update(){
+    ticking = false;
     var y = window.scrollY || 0;
     var dismissed = false;
     try { dismissed = localStorage.getItem("ssTickerOff") === "1"; } catch (e) {}
     if (dismissed) return;
-    if (y > 60 && !hidden){ hidden = true; t.style.display = "none"; document.documentElement.style.setProperty("--ticker-h", "0px"); }
-    else if (y <= 60 && hidden){ hidden = false; t.style.display = ""; document.documentElement.style.setProperty("--ticker-h", "38px"); }
+    if (y > HIDE_AT && !hidden){ hidden = true; t.classList.add("t-hide"); }
+    else if (y < SHOW_AT && hidden){ hidden = false; t.classList.remove("t-hide"); }
+  }
+  function onScroll(){
+    if (!ticking){ ticking = true; requestAnimationFrame(update); }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
+  update();
 })();
 </script>
 
@@ -2500,19 +2514,31 @@
 <style id="proof-css">
   /* Social proof toast — bottom-left; the WhatsApp button stays bottom-right. */
   .sp-toast{position:fixed; left:16px; bottom:calc(16px + env(safe-area-inset-bottom)); z-index:80;
-    display:flex; align-items:center; gap:11px; width:min(332px, calc(100vw - 32px));
-    background:var(--card); border:1px solid var(--line); border-radius:16px;
-    box-shadow:var(--shadow-up); padding:10px 12px; color:var(--ink);
-    opacity:0; transform:translateY(18px); pointer-events:none;
-    transition:opacity .45s ease, transform .45s cubic-bezier(.21,.9,.35,1)}
+    display:flex; align-items:center; gap:12px; width:min(336px, calc(100vw - 32px));
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    box-shadow:0 2px 6px rgba(20,27,46,.06), 0 18px 36px -16px rgba(20,27,46,.30);
+    padding:12px 14px 15px; color:var(--ink); overflow:hidden;
+    opacity:0; transform:translateY(14px); pointer-events:none;
+    transition:opacity .5s cubic-bezier(.22,.9,.3,1), transform .5s cubic-bezier(.22,.9,.3,1)}
   .sp-toast.sp-in{opacity:1; transform:translateY(0); pointer-events:auto}
-  .sp-toast.sp-out{opacity:0; transform:translateY(10px); pointer-events:none}
-  .sp-thumb{flex:none; width:48px; height:48px; border-radius:12px; display:grid; place-items:center; overflow:hidden}
+  .sp-toast.sp-out{opacity:0; transform:translateY(8px); pointer-events:none}
+  .sp-thumb{flex:none; width:50px; height:50px; border-radius:13px; display:grid; place-items:center; overflow:hidden;
+    box-shadow:inset 0 0 0 1px rgba(20,27,46,.10), 0 1px 2px rgba(20,27,46,.08)}
   .sp-thumb img{width:auto; height:auto; max-width:70%; max-height:70%; object-fit:contain}
   .sp-txt{flex:1; min-width:0; display:flex; flex-direction:column; gap:1px}
-  .sp-line1{font-size:13.5px; line-height:1.35; font-weight:600; color:var(--ink-2)}
-  .sp-line1 b{color:var(--ink); font-weight:800}
-  .sp-line2{font-size:12px; font-weight:600; color:var(--faint)}
+  .sp-line1{font-size:13.5px; line-height:1.35; font-weight:600; color:var(--ink)}
+  .sp-line1 b{font-weight:800}
+  .sp-line2{font-size:13px; line-height:1.35; font-weight:600; color:var(--muted);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .sp-line2 b{color:var(--ink-2); font-weight:700}
+  .sp-line3{font-size:12px; font-weight:600; color:var(--faint); display:flex; align-items:center; gap:5px; flex-wrap:wrap}
+  .sp-line3 .sp-price{color:var(--ink); font-weight:800}
+  .sp-verified{display:inline-flex; align-items:center; gap:3px; color:var(--green-text); font-weight:700}
+  .sp-verified svg{width:12px; height:12px; flex:none}
+  .sp-bar{position:absolute; left:0; right:0; bottom:0; height:3px; background:rgba(20,27,46,.06)}
+  .sp-bar-fill{display:block; height:100%; width:100%; background:var(--green); border-radius:0 3px 3px 0}
+  .sp-toast.sp-in .sp-bar-fill{animation:spProg 5.5s linear forwards}
+  @keyframes spProg{from{width:100%}to{width:0%}}
   .sp-close{flex:none; align-self:flex-start; width:26px; height:26px; margin:-2px -4px 0 0;
     border:0; background:transparent; color:var(--faint); font-size:18px; line-height:1;
     cursor:pointer; border-radius:8px; padding:0}
@@ -2524,7 +2550,22 @@
   @media (prefers-reduced-motion: reduce){
     .sp-toast{transition:opacity .2s ease; transform:none}
     .sp-toast.sp-out{transform:none}
+    .sp-toast.sp-in .sp-bar-fill{animation:none}
   }
+</style>
+
+<style id="fix-css">
+  /* ===== Top-of-page flicker fix (2026-12-03) =====
+     The ticker is fixed (out of flow) and hides with transform only; its
+     38px is reserved once by the body padding, so hiding/showing it can
+     never reflow the page. The sticky header and store toolbar now stick
+     to the true top and their offsets never change while scrolling. */
+  body{padding-top:var(--ticker-h)}
+  .ticker{position:fixed; top:0; left:0; right:0; transition:transform .32s ease}
+  .ticker.t-hide{transform:translateY(-105%)}
+  .topbar{top:var(--strip-h)}
+  .store-tools{top:calc(var(--header-h) + var(--strip-h))}
+  @media (prefers-reduced-motion: reduce){ .ticker{transition:none} }
 </style>
 </body>
 </html>
