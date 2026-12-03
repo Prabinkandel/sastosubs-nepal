@@ -2326,5 +2326,90 @@
   .store-tools{top:calc(var(--header-h) + var(--strip-h))}
   @media (prefers-reduced-motion: reduce){ .ticker{transition:none} }
 </style>
+
+<style id="cardopt-css">
+  /* ===== Optimized product cards (preview, 2026-12-03) =====
+     Presentation only — data, prices, plans, links and sheet behaviour
+     are unchanged. One uniform stage, one-line names, aligned price
+     rows and buttons, one badge style. */
+
+  /* clean consistent frame on every card, featured cards included */
+  .card{
+    border:1px solid var(--line); border-radius:18px;
+    box-shadow:0 1px 2px rgba(20,27,46,.05), 0 12px 26px -20px rgba(20,27,46,.30);
+  }
+  .card-feat,.card-hero.card-feat{
+    box-shadow:0 1px 2px rgba(20,27,46,.05), 0 12px 26px -20px rgba(20,27,46,.30);
+  }
+  @media (hover:hover) and (min-width:1024px){
+    .card:hover{
+      border-color:var(--line-strong);
+      box-shadow:0 2px 4px rgba(20,27,46,.06), 0 18px 34px -20px rgba(20,27,46,.35);
+    }
+  }
+
+  /* uniform tile stage: the identical inset box on every card (the hero
+     card is a normal card), artwork optically centred at one consistent
+     size — every product tile is a square, so one width/height pair
+     gives every logo the same visual weight */
+  .photo,.card-hero .photo{
+    margin:12px 12px 0; width:calc(100% - 24px); max-width:none;
+    aspect-ratio:1/1; height:auto; min-height:0; max-height:none;
+    border-radius:14px; flex:none;
+    display:grid; place-items:center; overflow:hidden;
+    box-shadow:inset 0 0 0 1px rgba(20,27,46,.07);
+  }
+  .photo img{
+    width:78%; height:78%; max-width:none; max-height:none;
+    object-fit:contain;
+  }
+
+  /* one badge style, one position (top-left) for every badge type */
+  .flag-pill,.sale-tag,.feat-tag,.tile-tag{
+    top:10px; left:10px; bottom:auto; right:auto; transform:none;
+    border-radius:999px; padding:5px 10px;
+    font-size:10.5px; font-weight:800; letter-spacing:.07em; line-height:1.3;
+    text-transform:uppercase; z-index:3; pointer-events:none;
+    box-shadow:0 2px 8px rgba(20,27,46,.28);
+  }
+  .flag-pill{background:#141B2E; color:#fff}
+  .sale-tag{background:var(--red); color:#fff}
+  .feat-tag{background:#141B2E; color:#fff}
+  .tile-tag{background:rgba(20,27,46,.88); color:#fff}
+
+  /* body rhythm: one-line name, fixed two-line description zone, so the
+     foot lands at the same height on every card in a row */
+  .card-body{padding:14px 14px 15px}
+  @media (min-width:640px){ .card-body{padding:16px 16px 17px} }
+  .card h3{
+    font-size:16px; line-height:1.3; font-weight:800;
+    min-height:0; display:block;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  }
+  @media (min-width:640px){ .card h3{font-size:17px; min-height:0} }
+  .card .desc{
+    font-size:13px; line-height:1.45; margin-top:5px;
+    min-height:37.7px;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+
+  /* price row on one baseline: From muted, price bold, count right */
+  .card-foot{margin-top:auto; padding-top:12px; border-top:none}
+  .price-row{display:flex; align-items:baseline; flex-wrap:nowrap; gap:6px}
+  .from-lbl{font-size:12px; font-weight:700; color:var(--muted); white-space:nowrap}
+  .price-row .was{font-size:12.5px; color:var(--faint); white-space:nowrap}
+  .price-row .now{font-size:20px; font-weight:800; color:var(--ink); white-space:nowrap}
+  .plans-n{margin-left:auto; font-size:12px; font-weight:600; color:var(--muted); white-space:nowrap}
+
+  /* full-width green action, same height on every card */
+  .order-btn.choose{
+    margin-top:11px; width:100%; height:48px; min-height:48px;
+    border:none; border-radius:12px;
+    background:#157347; color:#fff; font-size:14px; font-weight:800;
+    box-shadow:0 8px 16px -10px rgba(18,138,63,.55);
+  }
+  .order-btn.choose:hover{background:#0F5C39}
+  .order-btn.choose:active{background:#0F5C39; transform:scale(.99)}
+</style>
 </body>
 </html>
