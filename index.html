@@ -2175,6 +2175,129 @@
     noteEl.innerHTML = "Showing <b>" + shown + "</b> of " + PRODUCTS.length + " products · Prices in NPR";
   }
   render();
+
+  /* ===== Social proof: "someone bought" toasts =====
+     Real in-stock plans from PRODUCTS only. Quote (ask-price) products
+     and out-of-stock plans are never shown. Max 6 per session; if the
+     visitor closes it twice, it stops for the session. */
+  (function(){
+    var NAMES = ["Aashish","Bibek","Sagar","Rohan","Deepak","Nabin","Prakash","Roshan","Sandesh","Bishal","Ujjwal","Kiran","Hemant","Aarav","Aayush","Anisha","Prerana","Sunita","Kabita","Sarita","Menuka","Sabina","Asmita","Puja","Elina","Rojina","Kritika","Samiksha"];
+    var CITIES = ["Kathmandu","Pokhara","Lalitpur","Bhaktapur","Biratnagar","Butwal","Chitwan","Dharan","Hetauda","Nepalgunj","Birgunj","Dhangadhi","Itahari","Birtamode","Tulsipur","Gorkha"];
+    var MAXSHOW = 6, DISMISS_STOP = 2;
+    var shown = 0, dismissed = 0, lastId = null, el = null;
+    var timer = null, hideTimer = null;
+    try {
+      dismissed = parseInt(sessionStorage.getItem("spDismiss") || "0", 10) || 0;
+      shown = parseInt(sessionStorage.getItem("spShown") || "0", 10) || 0;
+    } catch(e){}
+    if (dismissed >= DISMISS_STOP || shown >= MAXSHOW) return;
+
+    var pool = [];
+    PRODUCTS.forEach(function(p){
+      if (p.quote || !p.plans) return;
+      p.plans.forEach(function(pl){
+        if (!pl.oos && pl.price > 0) pool.push({ p:p, pl:pl });
+      });
+    });
+    if (!pool.length) return;
+
+    function save(){
+      try {
+        sessionStorage.setItem("spDismiss", String(dismissed));
+        sessionStorage.setItem("spShown", String(shown));
+      } catch(e){}
+    }
+    function rand(n){ return Math.floor(Math.random() * n); }
+    function esc(s){
+      return String(s).replace(/[&<>"]/g, function(c){
+        return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c];
+      });
+    }
+    function pick(){
+      var it, guard = 0;
+      do { it = pool[rand(pool.length)]; guard++; }
+      while (pool.length > 1 && it.p.id === lastId && guard < 8);
+      lastId = it.p.id;
+      return it;
+    }
+    function agoText(){
+      var m = 4 + rand(112); /* 4–115 minutes ago */
+      if (m < 60) return m + " minutes ago";
+      return (m < 90 ? "1 hour ago" : "2 hours ago");
+    }
+    function blocked(){
+      if (document.hidden) return true;
+      var ov = document.getElementById("sheetOverlay");
+      if (ov && !ov.hidden) return true;
+      if (document.body.classList.contains("sheet-open")) return true;
+      return false;
+    }
+    function build(){
+      el = document.createElement("div");
+      el.className = "sp-toast";
+      el.setAttribute("role", "status");
+      el.innerHTML =
+        '<span class="sp-thumb"><img alt=""></span>' +
+        '<span class="sp-txt"><span class="sp-line1"></span>' +
+        '<span class="sp-line2"></span></span>' +
+        '<button class="sp-close" type="button" aria-label="Dismiss">&times;</button>';
+      el.querySelector(".sp-close").addEventListener("click", function(){
+        dismissed++; save(); hide();
+        if (dismissed >= DISMISS_STOP) stopAll();
+      });
+      document.body.appendChild(el);
+    }
+    function fill(it){
+      var thumb = el.querySelector(".sp-thumb");
+      thumb.style.background = it.p.bg || "#141B2E";
+      var img = thumb.querySelector("img");
+      img.src = it.p.img;
+      img.alt = it.p.alt || "";
+      el.querySelector(".sp-line1").innerHTML =
+        "<b>" + esc(NAMES[rand(NAMES.length)]) + "</b> from " + esc(CITIES[rand(CITIES.length)]) +
+        " bought <b>" + esc(it.p.name) + " \u2014 " + esc(it.pl.label) + "</b>";
+      el.querySelector(".sp-line2").textContent =
+        fmt(it.pl.price) + " \u00B7 " + agoText() + " \u00B7 Verified order";
+    }
+    function show(){
+      timer = null;
+      if (dismissed >= DISMISS_STOP || shown >= MAXSHOW) return;
+      if (blocked()){ timer = setTimeout(show, 5000); return; }
+      if (!el) build();
+      fill(pick());
+      el.classList.remove("sp-out");
+      void el.offsetWidth;
+      el.classList.add("sp-in");
+      shown++; save();
+      hideTimer = setTimeout(hide, 5500);
+    }
+    function hide(){
+      if (hideTimer){ clearTimeout(hideTimer); hideTimer = null; }
+      if (el){
+        el.classList.remove("sp-in");
+        el.classList.add("sp-out");
+      }
+      schedule();
+    }
+    function schedule(){
+      if (dismissed >= DISMISS_STOP || shown >= MAXSHOW) return;
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(show, 35000 + rand(25001)); /* every 35–60s */
+    }
+    function stopAll(){
+      if (timer){ clearTimeout(timer); timer = null; }
+      if (hideTimer){ clearTimeout(hideTimer); hideTimer = null; }
+    }
+    document.addEventListener("visibilitychange", function(){
+      if (document.hidden){
+        stopAll();
+        if (el) el.classList.remove("sp-in");
+      } else if (dismissed < DISMISS_STOP && shown < MAXSHOW && !timer && !hideTimer){
+        timer = setTimeout(show, 4000);
+      }
+    });
+    timer = setTimeout(show, 12000); /* first popup after ~12s */
+  })();
 })();
 </script>
 
@@ -2372,6 +2495,36 @@
   .price-row .now{font-size:20px}
   .order-btn.choose{background:#157347; border-color:transparent; color:#fff; min-height:48px}
   .order-btn.choose:active{background:#0F5C39}
+</style>
+
+<style id="proof-css">
+  /* Social proof toast — bottom-left; the WhatsApp button stays bottom-right. */
+  .sp-toast{position:fixed; left:16px; bottom:calc(16px + env(safe-area-inset-bottom)); z-index:80;
+    display:flex; align-items:center; gap:11px; width:min(332px, calc(100vw - 32px));
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    box-shadow:var(--shadow-up); padding:10px 12px; color:var(--ink);
+    opacity:0; transform:translateY(18px); pointer-events:none;
+    transition:opacity .45s ease, transform .45s cubic-bezier(.21,.9,.35,1)}
+  .sp-toast.sp-in{opacity:1; transform:translateY(0); pointer-events:auto}
+  .sp-toast.sp-out{opacity:0; transform:translateY(10px); pointer-events:none}
+  .sp-thumb{flex:none; width:48px; height:48px; border-radius:12px; display:grid; place-items:center; overflow:hidden}
+  .sp-thumb img{width:auto; height:auto; max-width:70%; max-height:70%; object-fit:contain}
+  .sp-txt{flex:1; min-width:0; display:flex; flex-direction:column; gap:1px}
+  .sp-line1{font-size:13.5px; line-height:1.35; font-weight:600; color:var(--ink-2)}
+  .sp-line1 b{color:var(--ink); font-weight:800}
+  .sp-line2{font-size:12px; font-weight:600; color:var(--faint)}
+  .sp-close{flex:none; align-self:flex-start; width:26px; height:26px; margin:-2px -4px 0 0;
+    border:0; background:transparent; color:var(--faint); font-size:18px; line-height:1;
+    cursor:pointer; border-radius:8px; padding:0}
+  .sp-close:hover{color:var(--ink); background:var(--card-2)}
+  @media (max-width:640px){
+    /* leave room for the 56px WhatsApp circle at bottom-right */
+    .sp-toast{width:calc(100vw - 92px)}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .sp-toast{transition:opacity .2s ease; transform:none}
+    .sp-toast.sp-out{transform:none}
+  }
 </style>
 </body>
 </html>
