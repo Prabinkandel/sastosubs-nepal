@@ -60,11 +60,11 @@
     --amber:#F5A623;
     --amber-ink:#1c1304;
     --amber-text:#8A5A00;
-    --green:#15a34a;
-    --green-strong:#128a3f;
-    --green-soft:rgba(21,163,74,.10);
-    --green-chip:#e8f7ee;
-    --green-text:#128a3f;
+    --green:#141B2E;
+    --green-strong:#232C47;
+    --green-soft:rgba(20,27,46,.07);
+    --green-chip:#E9ECF3;
+    --green-text:#232C47;
     --card-shadow:0 1px 3px rgba(23,20,16,.05), 0 16px 32px -16px rgba(23,20,16,.16);
     --focus:#3b6fe0;
     --shadow:0 1px 2px rgba(23,20,16,.05), 0 4px 14px -8px rgba(23,20,16,.08);
@@ -91,9 +91,9 @@
       --red-soft:rgba(232,38,45,.18);
       --red-text:#ff858c;
       --amber-text:#f5b93f;
-      --green-soft:rgba(21,163,74,.16);
-      --green-chip:rgba(21,163,74,.18);
-      --green-text:#57d98a;
+      --green-soft:rgba(20,27,46,.12);
+      --green-chip:rgba(20,27,46,.14);
+      --green-text:#B9C0D6;
       --card-shadow:0 1px 3px rgba(0,0,0,.5), 0 16px 32px -16px rgba(0,0,0,.75);
       --focus:#7ea6ff;
       --shadow:0 1px 2px rgba(0,0,0,.5);
@@ -663,7 +663,7 @@
   .pchip[aria-pressed="true"]{background:#141B2E; color:#FBF7F2; box-shadow:0 3px 8px -3px rgba(20,27,46,.5)}
   @media (prefers-color-scheme: dark){ .pchip[aria-pressed="true"]{background:#FBF7F2; color:#141B2E} }
   .price-row .now{color:var(--ink); letter-spacing:-.02em}
-  .order-btn{border-radius:11px; box-shadow:0 8px 16px -10px rgba(18,138,63,.7)}
+  .order-btn{border-radius:11px; box-shadow:0 8px 16px -10px rgba(20,27,46,.55)}
 
   /* category chips: ink when active (red stays the accent, not the fill) */
   .chip[aria-pressed="true"]{background:#141B2E; border-color:#141B2E; color:#FBF7F2}
@@ -786,7 +786,7 @@
     width:100%; min-height:54px; padding:13px 14px;
     background:var(--green); color:#fff; text-decoration:none;
     font-size:15.5px; font-weight:800; line-height:1.25; text-align:center;
-    border-radius:13px; box-shadow:0 10px 20px -10px rgba(18,138,63,.7);
+    border-radius:13px; box-shadow:0 10px 20px -10px rgba(20,27,46,.55);
     transition:background .15s ease, transform .1s ease;
   }
   .sheet-buy:hover{background:var(--green-strong)}
@@ -2266,31 +2266,31 @@
   .photo img{max-width:68%; max-height:62%}
   .card h3{font-size:16px}
   .price-row .now{font-size:20px}
-  .order-btn.choose{background:#157347; border-color:transparent; color:#fff; min-height:48px}
-  .order-btn.choose:active{background:#0F5C39}
+  .order-btn.choose{background:#141B2E; border-color:transparent; color:#fff; min-height:48px}
+  .order-btn.choose:active{background:#232C47}
 </style>
 
 <style id="proof-css">
   /* Social proof toast — bottom-left; the WhatsApp button stays bottom-right. */
   .sp-toast{position:fixed; left:16px; bottom:calc(16px + env(safe-area-inset-bottom)); z-index:80;
-    display:flex; align-items:center; gap:12px; width:min(336px, calc(100vw - 32px));
-    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    display:flex; align-items:center; gap:10px; width:min(306px, calc(100vw - 32px));
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
     box-shadow:0 2px 6px rgba(20,27,46,.06), 0 18px 36px -16px rgba(20,27,46,.30);
-    padding:12px 14px 15px; color:var(--ink); overflow:hidden;
+    padding:10px 12px 13px; color:var(--ink); overflow:hidden;
     opacity:0; transform:translateY(14px); pointer-events:none;
     transition:opacity .5s cubic-bezier(.22,.9,.3,1), transform .5s cubic-bezier(.22,.9,.3,1)}
   .sp-toast.sp-in{opacity:1; transform:translateY(0); pointer-events:auto}
   .sp-toast.sp-out{opacity:0; transform:translateY(8px); pointer-events:none}
-  .sp-thumb{flex:none; width:50px; height:50px; border-radius:13px; display:grid; place-items:center; overflow:hidden;
+  .sp-thumb{flex:none; width:44px; height:44px; border-radius:11px; display:grid; place-items:center; overflow:hidden;
     box-shadow:inset 0 0 0 1px rgba(20,27,46,.10), 0 1px 2px rgba(20,27,46,.08)}
   .sp-thumb img{width:auto; height:auto; max-width:70%; max-height:70%; object-fit:contain}
   .sp-txt{flex:1; min-width:0; display:flex; flex-direction:column; gap:1px}
-  .sp-line1{font-size:13.5px; line-height:1.35; font-weight:600; color:var(--ink)}
+  .sp-line1{font-size:12.5px; line-height:1.35; font-weight:600; color:var(--ink)}
   .sp-line1 b{font-weight:800}
-  .sp-line2{font-size:13px; line-height:1.35; font-weight:600; color:var(--muted);
+  .sp-line2{font-size:12px; line-height:1.35; font-weight:600; color:var(--muted);
     white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .sp-line2 b{color:var(--ink-2); font-weight:700}
-  .sp-line3{font-size:12px; font-weight:600; color:var(--faint); display:flex; align-items:center; gap:5px; flex-wrap:wrap}
+  .sp-line3{font-size:11px; font-weight:600; color:var(--faint); display:flex; align-items:center; gap:5px; flex-wrap:wrap}
   .sp-line3 .sp-price{color:var(--ink); font-weight:800}
   .sp-verified{display:inline-flex; align-items:center; gap:3px; color:var(--green-text); font-weight:700}
   .sp-verified svg{width:12px; height:12px; flex:none}
@@ -2298,13 +2298,13 @@
   .sp-bar-fill{display:block; height:100%; width:100%; background:var(--green); border-radius:0 3px 3px 0}
   .sp-toast.sp-in .sp-bar-fill{animation:spProg 5.5s linear forwards}
   @keyframes spProg{from{width:100%}to{width:0%}}
-  .sp-close{flex:none; align-self:flex-start; width:26px; height:26px; margin:-2px -4px 0 0;
+  .sp-close{flex:none; align-self:flex-start; width:24px; height:24px; margin:-2px -4px 0 0;
     border:0; background:transparent; color:var(--faint); font-size:18px; line-height:1;
     cursor:pointer; border-radius:8px; padding:0}
   .sp-close:hover{color:var(--ink); background:var(--card-2)}
   @media (max-width:640px){
     /* leave room for the 56px WhatsApp circle at bottom-right */
-    .sp-toast{width:calc(100vw - 92px)}
+    .sp-toast{width:calc(100vw - 106px)}
   }
   @media (prefers-reduced-motion: reduce){
     .sp-toast{transition:opacity .2s ease; transform:none}
@@ -2405,11 +2405,11 @@
   .order-btn.choose{
     margin-top:11px; width:100%; height:48px; min-height:48px;
     border:none; border-radius:12px;
-    background:#157347; color:#fff; font-size:14px; font-weight:800;
-    box-shadow:0 8px 16px -10px rgba(18,138,63,.55);
+    background:#141B2E; color:#fff; font-size:14px; font-weight:800;
+    box-shadow:0 8px 16px -10px rgba(20,27,46,.45);
   }
-  .order-btn.choose:hover{background:#0F5C39}
-  .order-btn.choose:active{background:#0F5C39; transform:scale(.99)}
+  .order-btn.choose:hover{background:#232C47}
+  .order-btn.choose:active{background:#232C47; transform:scale(.99)}
 </style>
 </body>
 </html>
