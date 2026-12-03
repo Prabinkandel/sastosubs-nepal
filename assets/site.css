@@ -1,7 +1,7 @@
 /* ==========================================================================
    SastoSubs Nepal — Original "Digital Pass" Cream Theme (All 28 Pages)
    Warm cream paper (#FBF7F2) + ink navy (#141B2E) + brand red (#e8262d)
-   + warm amber (#F5A623) + emerald green (#157347 / #15a34a).
+   + warm amber (#F5A623) + emerald green (#141B2E / #141B2E).
    Always opens in the signature cream theme; optional manual dark mode toggle.
    ========================================================================== */
 
@@ -27,13 +27,13 @@
   --amber-ink: #1c1304;
   --amber-text: #8A5A00;
   --amber-soft: rgba(245, 166, 35, 0.28);
-  --green: #15a34a;
-  --green-strong: #128a3f;
-  --green-card: #157347;
-  --green-card-active: #0F5C39;
-  --green-soft: rgba(21, 163, 74, 0.10);
-  --green-chip: #e8f7ee;
-  --green-text: #128a3f;
+  --green: #141B2E;
+  --green-strong: #232C47;
+  --green-card: #141B2E;
+  --green-card-active: #232C47;
+  --green-soft: rgba(20, 27, 46, 0.07);
+  --green-chip: #E9ECF3;
+  --green-text: #232C47;
   --focus: #3b6fe0;
   --shadow-sm: 0 1px 2px rgba(23, 20, 16, 0.05), 0 4px 14px -8px rgba(23, 20, 16, 0.08);
   --shadow-md: 0 1px 3px rgba(23, 20, 16, 0.05), 0 16px 32px -16px rgba(23, 20, 16, 0.16);
@@ -69,13 +69,13 @@
   --amber-bright: #f5b93f;
   --amber-text: #f5b93f;
   --amber-soft: rgba(245, 166, 35, 0.22);
-  --green: #15a34a;
-  --green-strong: #128a3f;
-  --green-card: #157347;
-  --green-card-active: #0F5C39;
-  --green-soft: rgba(21, 163, 74, 0.16);
-  --green-chip: rgba(21, 163, 74, 0.18);
-  --green-text: #57d98a;
+  --green: #141B2E;
+  --green-strong: #232C47;
+  --green-card: #141B2E;
+  --green-card-active: #232C47;
+  --green-soft: rgba(20, 27, 46, 0.12);
+  --green-chip: rgba(20, 27, 46, 0.14);
+  --green-text: #B9C0D6;
   --focus: #7ea6ff;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
   --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.5), 0 16px 32px -16px rgba(0, 0, 0, 0.75);
@@ -475,7 +475,7 @@ h2.sec-title::before {
   background: var(--green-card); color: #fff; border: 0; border-radius: 11px;
   font-family: var(--font); font-size: 14px; font-weight: 800; line-height: 1.2;
   cursor: pointer; text-decoration: none; white-space: nowrap;
-  box-shadow: 0 8px 16px -10px rgba(18, 138, 63, 0.7);
+  box-shadow: 0 8px 16px -10px rgba(20, 27, 46, 0.55);
   transition: background 0.15s ease, transform 0.1s ease;
 }
 .order-btn:hover, .order-btn:active { background: var(--green-card-active); color: #fff; }
@@ -879,7 +879,7 @@ body.sheet-open .ss-proof {
   display: flex; align-items: center; justify-content: center; gap: 8px;
   width: 100%; min-height: 52px; padding: 13px 14px; border-radius: 13px;
   background: var(--green); color: #fff; text-decoration: none; font-size: 15.5px; font-weight: 800;
-  box-shadow: 0 10px 20px -10px rgba(18, 138, 63, 0.7);
+  box-shadow: 0 10px 20px -10px rgba(20, 27, 46, 0.55);
 }
 .sheet-buy:hover { background: var(--green-strong); color: #fff; }
 .sheet-buy svg { width: 18px; height: 18px; flex: none; }
