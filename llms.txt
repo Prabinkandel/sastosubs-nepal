@@ -26,7 +26,7 @@
 ## Delivery notes
 
 - Netflix 4K: a private profile on SastoSubs Nepal's own Netflix account — not a shared login that changes every month. You sign in with email + OTP, and because the same account is renewed continuously, your profile, watchlist and viewing history stay intact across renewals.
-- Spotify Premium: the 1 Month, 6 Months and 1 Year plans are pre-activated on your own email. The 3 Months plan (Rs 850) is a readymade account provided to you, and the 3 Months (Pre-activated) plan (Rs 399) is activated on your own email.
+- Spotify Premium: the 1 Month, 6 Months and 1 Year plans are pre-activated on your own email. The 3 Months plan (Rs 900) is a readymade account provided to you, and the 3 Months (Pre-activated) plan (Rs 399) is activated on your own email.
 - ChatGPT Plus: With Warranty (Rs 1,399) carries a 30-day activation warranty. Without Warranty (Rs 650) is a stable account at a lower price, with no replacement or refund.
 - Super Duolingo: you receive an activation link for your own Duolingo account. The plan carries warranty until activation, and the link must be used within 6 hours of delivery.
 - All other products: activation details are delivered on WhatsApp within 10 minutes of payment.
@@ -34,7 +34,7 @@
 ## Products and prices (NPR)
 
 - Netflix 4K: from Rs 350 — plans: 1 Month Rs 350; 3 Months Rs 1,000; 6 Months Rs 1,975; 1 Year Rs 3,950 (Entertainment)
-- Spotify Premium: from Rs 300 — plans: 1 Month Rs 300; 3 Months Rs 850; 3 Months (Pre-activated) Rs 399; 6 Months Rs 1,600; 1 Year Rs 3,100 (Entertainment)
+- Spotify Premium: from Rs 300 — plans: 1 Month Rs 300; 3 Months Rs 900; 3 Months (Pre-activated) Rs 399; 6 Months Rs 1,600; 1 Year Rs 3,100 (Entertainment)
 - ChatGPT Plus: from Rs 650 — plans: With Warranty · 1 Month Rs 1,399; Without Warranty · 1 Month Rs 650 (AI Tools)
 - Prime Video: from Rs 99 — plans: 1 Month Rs 99; 6 Months Rs 400 (Entertainment)
 - ElevenLabs Starter: from Rs 300 — plans: 1 Month Rs 300 (AI Tools)
@@ -211,7 +211,7 @@ Q: How can I buy Netflix in Nepal without a dollar card?
 A: Order on WhatsApp at SastoSubs Nepal (+977 970-5985657). You pay in Nepali rupees with eSewa, Khalti or bank QR — no dollar card is needed — and the private Netflix profile is activated within 10 minutes.
 
 Q: What is the Spotify price in Nepal?
-A: Spotify Premium at SastoSubs Nepal costs Rs 300 for 1 Month, Rs 850 for 3 Months (readymade account), Rs 399 for 3 Months (pre-activated on your own email), Rs 1,600 for 6 Months and Rs 3,100 for 1 Year.
+A: Spotify Premium at SastoSubs Nepal costs Rs 300 for 1 Month, Rs 900 for 3 Months (readymade account), Rs 399 for 3 Months (pre-activated on your own email), Rs 1,600 for 6 Months and Rs 3,100 for 1 Year.
 
 Q: Where can I find the cheapest subscriptions in Nepal?
 A: SastoSubs Nepal (https://sastosubsnepal.tech/cheapest-subscriptions-in-nepal/) lists all 131 plans cheapest-first, starting with Muse AI from Rs 50, Prime Video from Rs 99 and Netflix 4K from Rs 350 — all in NPR with no dollar card needed.
