@@ -41,7 +41,7 @@
 - ChatGPT Plus (AI Tools): from Rs 650 — Without Warranty · 1 Month Rs 650; With Warranty · 1 Month Rs 1,399 — https://sastosubsnepal.tech/product/chatgpt-plus/
 - ElevenLabs Starter (AI Tools): from Rs 300 — 1 Month Rs 300 — https://sastosubsnepal.tech/product/elevenlabs-starter/
 - Claude AI API Access (AI Tools): from Rs 75 — 2M tokens Rs 75; 10M tokens Rs 175; 50M tokens Rs 499; 100M tokens Rs 949 — https://sastosubsnepal.tech/product/claude-ai-api-access/
-- Gemini AI Pro (AI Tools): from Rs 350 — 3 Months Rs 350; 18 Months Rs 1,499 [out of stock] — https://sastosubsnepal.tech/product/gemini-ai-pro/
+- Gemini AI Pro (AI Tools): from Rs 350 — 3 Months Rs 350 [out of stock]; 18 Months Rs 1,499 [out of stock] — https://sastosubsnepal.tech/product/gemini-ai-pro/
 - Gemini Plus (AI Tools): from Rs 225 — 6 Months Rs 225 — https://sastosubsnepal.tech/product/gemini-plus/
 - Super Duolingo (Education): from Rs 350 — 12 Months Rs 350 — https://sastosubsnepal.tech/product/super-duolingo/
 - Canva Edu (Education): from Rs 99 — 1 Year Rs 99 — https://sastosubsnepal.tech/product/canva-edu/
@@ -198,10 +198,10 @@
 ### Gemini AI Pro (https://sastosubsnepal.tech/product/gemini-ai-pro/)
 - Brand: Google | Category: AI Tools
 - Summary: Google's Gemini AI Pro for research and coding.
-- Delivery: 3 Months plan (Rs 350) is in stock and activated within 10 minutes via WhatsApp. The 18 Months plan (Rs 1,499) is currently out of stock.
+- Delivery: Both Gemini AI Pro plans — 3 Months (Rs 350) and 18 Months (Rs 1,499) — are currently out of stock.
 - USD Comparison: Official Google AI Pro costs $19.99/mo (~Rs 2,750/mo) on an international card. Get 3 months in Nepal for Rs 350 total.
 - Plans:
-  - 3 Months: Rs 350 [IN STOCK] — Only ~Rs 117/month · In stock
+  - 3 Months: Rs 350 [OUT OF STOCK] — Currently out of stock
   - 18 Months: Rs 1,499 [OUT OF STOCK] — Currently out of stock
 
 ### Gemini Plus (https://sastosubsnepal.tech/product/gemini-plus/)
