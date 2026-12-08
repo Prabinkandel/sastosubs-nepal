@@ -42,7 +42,7 @@
 - ElevenLabs Starter (AI Tools): from Rs 300 — 1 Month Rs 300 — https://sastosubsnepal.tech/product/elevenlabs-starter/
 - Claude AI API Access (AI Tools): from Rs 75 — 2M tokens Rs 75; 10M tokens Rs 175; 50M tokens Rs 499; 100M tokens Rs 949 — https://sastosubsnepal.tech/product/claude-ai-api-access/
 - Gemini AI Pro (AI Tools): from Rs 350 — 3 Months Rs 350 [out of stock]; 18 Months Rs 1,499 [out of stock] — https://sastosubsnepal.tech/product/gemini-ai-pro/
-- Gemini Plus (AI Tools): from Rs 225 — 6 Months Rs 225 — https://sastosubsnepal.tech/product/gemini-plus/
+- Gemini Plus (AI Tools): from Rs 225 — 6 Months Rs 225 [out of stock] — https://sastosubsnepal.tech/product/gemini-plus/
 - Super Duolingo (Education): from Rs 350 — 12 Months Rs 350 — https://sastosubsnepal.tech/product/super-duolingo/
 - Canva Edu (Education): from Rs 99 — 1 Year Rs 99 — https://sastosubsnepal.tech/product/canva-edu/
 - Microsoft Office + Windows 10/11 Pro (Cloud & Office): from Rs 350 — Lifetime Rs 350 — https://sastosubsnepal.tech/product/microsoft-office-windows-pro/
@@ -207,10 +207,10 @@
 ### Gemini Plus (https://sastosubsnepal.tech/product/gemini-plus/)
 - Brand: Google | Category: AI Tools
 - Summary: Gemini Plus with 6 months of AI Pro features.
-- Delivery: Single 6-Month plan at Rs 225, delivered directly in your WhatsApp chat within 10 minutes of NPR payment.
+- Delivery: The single 6-Month plan (Rs 225) is currently out of stock.
 - USD Comparison: 6 full months of Gemini Plus AI features for Rs 225 — less than Rs 38 per month in NPR.
 - Plans:
-  - 6 Months: Rs 225 [IN STOCK] — Only ~Rs 38/month · 6 months of AI Pro features
+  - 6 Months: Rs 225 [OUT OF STOCK] — Currently out of stock
 
 ### Super Duolingo (https://sastosubsnepal.tech/product/super-duolingo/)
 - Brand: Duolingo | Category: Education
