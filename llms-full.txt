@@ -34,7 +34,7 @@
 
 ## Products & Verified Prices (NPR — Checked 2 December 2026)
 - Netflix 4K (Streaming): from Rs 350 — 3 Months Rs 1,000; 6 Months Rs 1,975; 1 Year Rs 3,950; 1 Month Rs 350 — https://sastosubsnepal.tech/product/netflix/
-- CapCut Pro (Design & Media): from Rs 325 — 1 Device · 7 Days Rs 59 [out of stock]; 1 Device (Mobile Only) · 1 Month Rs 250 [out of stock]; 2 Devices PC · 1 Month Rs 325 — https://sastosubsnepal.tech/product/capcut-pro/
+- CapCut Pro (Design & Media): from Rs 59 — 1 Device · 7 Days Rs 59 [IN STOCK]; 1 Device (Mobile Only) · 1 Month Rs 250 [out of stock]; 2 Devices PC · 1 Month Rs 325 — https://sastosubsnepal.tech/product/capcut-pro/
 - Muse AI (AI Tools): from Rs 50 — 1 Billion Tokens — No Warranty Rs 50; 1 Billion Tokens — Full Warranty Rs 250; 30 Billion Tokens Rs 499 — https://sastosubsnepal.tech/product/muse-ai/
 - Prime Video (Streaming): from Rs 99 — 1 Month Rs 99; 6 Months Rs 350 (1 month warranty only); 1 Month Full Account Rs 250; 6 Months Full Account Rs 450 (1 month warranty only) — https://sastosubsnepal.tech/product/prime-video/
 - Spotify Premium (Streaming): from Rs 300 — 1 Month Rs 300; 3 Months (Pre-activated account) Rs 399; 3 Months (Readymade) Rs 900; 6 Months Rs 1,600; 1 Year Rs 3,100 — https://sastosubsnepal.tech/product/spotify-premium/
@@ -45,6 +45,7 @@
 - Gemini Plus (AI Tools): from Rs 225 — 6 Months Rs 225 [out of stock] — https://sastosubsnepal.tech/product/gemini-plus/
 - Super Duolingo (Education): from Rs 350 — 12 Months Rs 350 — https://sastosubsnepal.tech/product/super-duolingo/
 - Canva Edu (Education): from Rs 99 — 1 Year Rs 99 — https://sastosubsnepal.tech/product/canva-edu/
+- Figma (Design & Media): from Rs 1,500 — 2 Years Education Plan Rs 1,500 (1 Year warranty) — https://sastosubsnepal.tech/product/figma/
 - Microsoft Office + Windows 10/11 Pro (Cloud & Office): from Rs 350 — Lifetime Rs 350 — https://sastosubsnepal.tech/product/microsoft-office-windows-pro/
 - .com Domain (Cloud & Office): from Rs 450 — 1 Year Rs 450 — https://sastosubsnepal.tech/product/com-domain/
 - AI Fiesta Bundle (AI Tools): from Rs 1,799 — 1 Month Rs 1,799 — https://sastosubsnepal.tech/product/ai-fiesta-bundle/
@@ -63,6 +64,7 @@
 - Google One (Cloud & Office): from Rs 3,000 — 1 Year Rs 3,000 — https://sastosubsnepal.tech/product/google-one/
 - McAfee Antivirus (Cloud & Office): from Rs 5,990 — 4 Years Rs 5,990 — https://sastosubsnepal.tech/product/mcafee-antivirus/
 - Microsoft 365 (Cloud & Office): from Rs 199 — Plus 1 Year Rs 199; 1 Month Rs 499; 1 Year Rs 5,000 — https://sastosubsnepal.tech/product/microsoft-365/
+- Outlook/Hotmail Email (Cloud & Office): from Rs 19 — 1 Account Rs 19 — https://sastosubsnepal.tech/product/outlook-hotmail-email/
 - NordVPN (Cloud & Office): from Rs 499 — 1 Month Rs 499 — https://sastosubsnepal.tech/product/nordvpn/
 - Surfshark VPN (Cloud & Office): from Rs 499 — 1 Month Rs 499 — https://sastosubsnepal.tech/product/surfshark/
 - VPN Bundle (Cloud & Office): from Rs 1,790 — Bundle · Nord 3M + Surfshark 2M Rs 1,790 — https://sastosubsnepal.tech/product/vpn-bundle/
@@ -70,8 +72,9 @@
 - Zoom Pro (Cloud & Office): from Rs 2,200 — 1 Month Rs 2,200 — https://sastosubsnepal.tech/product/zoom-pro/
 - Adobe Creative Cloud (Design & Media): from Rs 2,199 — 1 Month Rs 2,199; 4 Months Rs 3,999 — https://sastosubsnepal.tech/product/adobe-creative-cloud/
 - Canva Pro (Design & Media): from Rs 399 — 1 Year Rs 399; Individual · 1 Month Rs 950 — https://sastosubsnepal.tech/product/canva-pro/
+- Figma (Design & Media): from Rs 1,500 — 2 Years Education Plan Rs 1,500 (1 Year warranty) — https://sastosubsnepal.tech/product/figma/
 - Epidemic Sound (Design & Media): from Rs 999 — Creator · 1 Month Rs 999 — https://sastosubsnepal.tech/product/epidemic-sound/
-- Coursera Plus (Education): from Rs 1,999 — 1 Year Rs 1,999 — https://sastosubsnepal.tech/product/coursera-plus/
+- Coursera Plus (Education): from Rs 450 — Premium · 1 Year Rs 450 (No Warranty); 1 Year Rs 1,999 — https://sastosubsnepal.tech/product/coursera-plus/
 - Free Fire Diamonds (Gaming): from Rs 11 — Starter Top-Up Rs 11 — https://sastosubsnepal.tech/product/free-fire-diamonds/
 - Genshin Impact Top-Up (Gaming): from Rs 216 — Starter Top-Up Rs 216 — https://sastosubsnepal.tech/product/genshin-impact/
 - Minecraft (Gaming): from Rs 890 — Full Game · Lifetime Rs 890 — https://sastosubsnepal.tech/product/minecraft/
@@ -112,7 +115,7 @@
 - Netflix Personal Account (Streaming): from Rs 999 — Basic · 1 Month Rs 999 — https://sastosubsnepal.tech/product/netflix-personal-account/
 - SonyLIV Premium (Streaming): from Rs 749 — 1 Month Rs 749; 1 Year (Mobile Plan) Rs 749 — https://sastosubsnepal.tech/product/sonyliv/
 - Ullu Premium (Streaming): from Rs 349 — 1 Month Rs 349 — https://sastosubsnepal.tech/product/ullu/
-- YouTube Premium (Streaming): from Rs 399 — 1 Month Rs 399; 3 Months Rs 999; Individual · 3 Months Rs 1,499; 6 Months Rs 1,999; 1 Year Rs 2,299 — https://sastosubsnepal.tech/product/youtube-premium/
+- YouTube Premium (Streaming): from Rs 250 — 1 Month Full Account Rs 250; — 1 Month Rs 399; 3 Months Rs 999; Individual · 3 Months Rs 1,499; 6 Months Rs 1,999; 1 Year Rs 2,299 — https://sastosubsnepal.tech/product/youtube-premium/
 - ZEE5 Premium (Streaming): from Rs 499 — 1 Month Rs 499; 6 Months Rs 1,799; 1 Year Rs 2,499 — https://sastosubsnepal.tech/product/zee5/
 
 ## Detailed Delivery & Warranty Notes

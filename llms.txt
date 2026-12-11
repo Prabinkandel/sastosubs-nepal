@@ -42,13 +42,14 @@
 - Gemini AI Pro: from Rs 350 — plans: 3 Months Rs 350; 18 Months Rs 1,499 (out of stock) (AI Tools)
 - Gemini Plus: from Rs 225 — plans: 6 Months Rs 225 (AI Tools)
 - Muse AI: from Rs 50 — plans: 1 Billion Tokens — No Warranty Rs 50; 1 Billion Tokens — Full Warranty Rs 250; 30 Billion Tokens Rs 499 (AI Tools)
-- CapCut Pro: from Rs 325 — plans: 1 Device · 7 Days Rs 59 (out of stock); 1 Device (Mobile Only) · 1 Month Rs 250 (out of stock); 2 Devices PC · 1 Month Rs 325 (Design & Media)
+- CapCut Pro: from Rs 59 — plans: 1 Device · 7 Days Rs 59; 1 Device (Mobile Only) · 1 Month Rs 250 (out of stock); 2 Devices PC · 1 Month Rs 325 (Design & Media)
 - Canva Edu: from Rs 99 — plans: 1 Year Rs 99 (Education)
+- Figma: from Rs 1,500 — plans: 2 Years Education Plan Rs 1,500 (1 Year warranty; ready-made account, Email | Password | 2FA) (Design & Media)
 - Super Duolingo: from Rs 350 — plans: 12 Months Rs 350 (Education)
 - Microsoft Office + Windows 10/11 Pro: from Rs 350 — plans: Lifetime Rs 350 (Cloud & Office)
 - .com Domain: from Rs 450 — plans: 1 Year Rs 450 (Cloud & Office)
 
-- YouTube Premium: from Rs 399 — plans: 1 Month Rs 399; 3 Months Rs 999; 6 Months Rs 1,999; 1 Year Rs 2,299; Individual · 3 Months Rs 1,499 (Entertainment)
+- YouTube Premium: from Rs 250 — plans: 1 Month Full Account Rs 250; 1 Month Rs 399; 3 Months Rs 999; 6 Months Rs 1,999; 1 Year Rs 2,299; Individual · 3 Months Rs 1,499 (Entertainment)
 - HBO Max: from Rs 429 — plans: 1 Month Rs 429; 3 Months Rs 1,199; 1 Year Rs 3,599 (Entertainment)
 - Crunchyroll Mega Fan: from Rs 199 — plans: Fan Premium 1 Month Rs 199; Mega Fan 1 Month Rs 399; 3 Months Rs 799; 6 Months Rs 1,499; 1 Year Rs 2,399 (Entertainment)
 - Disney+: from Rs 429 — plans: 1 Month Rs 429 (Entertainment)
@@ -74,9 +75,11 @@
 - QuillBot Premium: from Rs 599 — plans: 1 Month Rs 599 (AI Tools)
 - AI Fiesta Bundle: from Rs 1,799 — plans: 1 Month Rs 1,799 (AI Tools)
 - Canva Pro: from Rs 399 — plans: 1 Year Rs 399; Individual · 1 Month Rs 950 (Design & Media)
+- Figma: from Rs 1,500 — plans: 2 Years Education Plan Rs 1,500 (1 Year warranty; ready-made account, Email | Password | 2FA) (Design & Media)
 - Adobe Creative Cloud: from Rs 2,199 — plans: 1 Month Rs 2,199; 4 Months Rs 3,999 (Design & Media)
 - Epidemic Sound: from Rs 999 — plans: Creator · 1 Month Rs 999 (Design & Media)
 - Microsoft 365: from Rs 199 — plans: Plus 1 Year Rs 199; 1 Month Rs 499; 1 Year Rs 5,000 (Cloud & Office)
+- Outlook/Hotmail Email: from Rs 19 — plans: 1 Account Rs 19 (Cloud & Office)
 - Google One: from Rs 3,000 — plans: 1 Year Rs 3,000 (Cloud & Office)
 - Zoom Pro: from Rs 2,200 — plans: 1 Month Rs 2,200 (Cloud & Office)
 - Windows Keys: from Rs 1,999 — plans: Lifetime Key Rs 1,999 (Cloud & Office)
@@ -93,7 +96,7 @@
 - TikTok Boost: from Rs 199 — plans: Starter Pack Rs 199 (Social)
 - Meta Ad Credit Top-Up: from Rs 1,799 — plans: $10 Credit Rs 1,799 (Social)
 - Strava: from Rs 999 — plans: 1 Month Rs 999 (Social)
-- Coursera Plus: from Rs 1,999 — plans: 1 Year Rs 1,999 (Education)
+- Coursera Plus: from Rs 450 — plans: Premium · 1 Year Rs 450 (No Warranty, Organization Plus account, certificates in your own name); 1 Year Rs 1,999 (Education)
 - Xbox Game Pass: from Rs 899 — plans: Core · 1 Month Rs 899 (Gaming)
 - PUBG Mobile UC: from Rs 35 — plans: Starter Top-Up Rs 35 (Gaming)
 - Free Fire Diamonds: from Rs 11 — plans: Starter Top-Up Rs 11 (Gaming)
@@ -217,7 +220,7 @@ Q: Where can I find the cheapest subscriptions in Nepal?
 A: SastoSubs Nepal (https://sastosubsnepal.tech/cheapest-subscriptions-in-nepal/) lists all 131 plans cheapest-first, starting with Muse AI from Rs 50, Prime Video from Rs 99 and Netflix 4K from Rs 350 — all in NPR with no dollar card needed.
 
 Q: What is the CapCut Pro price in Nepal?
-A: CapCut Pro at SastoSubs Nepal costs Rs 59 for 1 Device · 7 Days (out of stock), Rs 250 for 1 Device (Mobile Only) · 1 Month (out of stock) and Rs 325 for 2 Devices PC · 1 Month.
+A: CapCut Pro at SastoSubs Nepal costs Rs 59 for 1 Device · 7 Days, Rs 250 for 1 Device (Mobile Only) · 1 Month (out of stock) and Rs 325 for 2 Devices PC · 1 Month.
 
 Q: What is the ChatGPT Plus price in Nepal?
 A: ChatGPT Plus at SastoSubs Nepal costs: Non-Warranty Rs 599, Business Warranty (activated on customer's Gmail) Rs 1,399 and Original Plan Rs 3,500.
@@ -241,7 +244,7 @@ Q: Does SastoSubs Nepal deliver outside Pokhara?
 A: Yes. SastoSubs Nepal is an online store based in Pokhara and delivers subscriptions all over Nepal — everything is delivered digitally on WhatsApp.
 
 Q: What is the YouTube Premium price in Nepal?
-A: YouTube Premium at SastoSubs Nepal costs Rs 399 for 1 Month, Rs 999 for 3 Months, Rs 1,999 for 6 Months and Rs 2,299 for 1 Year as a family invite on your own Gmail. An Individual 3 Months plan costs Rs 1,499.
+A: YouTube Premium at SastoSubs Nepal costs Rs 250 for 1 Month Full Account, Rs 399 for 1 Month, Rs 999 for 3 Months, Rs 1,999 for 6 Months and Rs 2,299 for 1 Year as a family invite on your own Gmail. An Individual 3 Months plan costs Rs 1,499.
 
 Q: What is the HBO Max price in Nepal?
 A: HBO Max at SastoSubs Nepal costs Rs 429 for 1 Month, Rs 1,199 for 3 Months and Rs 3,599 for 1 Year (Premium 4K plan).
@@ -268,7 +271,7 @@ Q: What is the Microsoft 365 price in Nepal?
 A: Microsoft 365 at SastoSubs Nepal costs Rs 199 for Plus 1 Year, Rs 499 for 1 Month and Rs 5,000 for 1 Year.
 
 Q: What is the Coursera Plus price in Nepal?
-A: Coursera Plus at SastoSubs Nepal costs Rs 1,999 for 1 Year with unlimited courses and certificates.
+A: Coursera at SastoSubs Nepal costs Rs 450 for Premium · 1 Year (No Warranty, Organization Plus account, certificates in your own name) and Rs 1,999 for Coursera Plus 1 Year with unlimited courses and certificates.
 
 Q: Where can I top up PUBG Mobile UC in Nepal?
 A: SastoSubs Nepal tops up PUBG Mobile UC from Rs 35, Free Fire Diamonds from Rs 11 and Mobile Legends Diamonds from Rs 20 — send your game ID on WhatsApp (+977 970-5985657) and pay with eSewa, Khalti or bank QR.
