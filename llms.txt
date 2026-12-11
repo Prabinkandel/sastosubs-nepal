@@ -76,7 +76,7 @@
 - Canva Pro: from Rs 399 — plans: 1 Year Rs 399; Individual · 1 Month Rs 950 (Design & Media)
 - Adobe Creative Cloud: from Rs 2,199 — plans: 1 Month Rs 2,199; 4 Months Rs 3,999 (Design & Media)
 - Epidemic Sound: from Rs 999 — plans: Creator · 1 Month Rs 999 (Design & Media)
-- Microsoft 365: from Rs 499 — plans: 1 Month Rs 499; 1 Year Rs 5,000 (Cloud & Office)
+- Microsoft 365: from Rs 199 — plans: Plus 1 Year Rs 199; 1 Month Rs 499; 1 Year Rs 5,000 (Cloud & Office)
 - Google One: from Rs 3,000 — plans: 1 Year Rs 3,000 (Cloud & Office)
 - Zoom Pro: from Rs 2,200 — plans: 1 Month Rs 2,200 (Cloud & Office)
 - Windows Keys: from Rs 1,999 — plans: Lifetime Key Rs 1,999 (Cloud & Office)
@@ -265,7 +265,7 @@ Q: What is the NordVPN price in Nepal?
 A: NordVPN at SastoSubs Nepal costs Rs 499 for 1 Month. Surfshark VPN also costs Rs 499 for 1 Month and ExpressVPN costs Rs 1,099 for 1 Month.
 
 Q: What is the Microsoft 365 price in Nepal?
-A: Microsoft 365 at SastoSubs Nepal costs Rs 499 for 1 Month and Rs 5,000 for 1 Year.
+A: Microsoft 365 at SastoSubs Nepal costs Rs 199 for Plus 1 Year, Rs 499 for 1 Month and Rs 5,000 for 1 Year.
 
 Q: What is the Coursera Plus price in Nepal?
 A: Coursera Plus at SastoSubs Nepal costs Rs 1,999 for 1 Year with unlimited courses and certificates.
