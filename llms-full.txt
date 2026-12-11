@@ -36,10 +36,10 @@
 - Netflix 4K (Streaming): from Rs 350 — 3 Months Rs 1,000; 6 Months Rs 1,975; 1 Year Rs 3,950; 1 Month Rs 350 — https://sastosubsnepal.tech/product/netflix/
 - CapCut Pro (Design & Media): from Rs 325 — 1 Device · 7 Days Rs 59 [out of stock]; 1 Device (Mobile Only) · 1 Month Rs 250 [out of stock]; 2 Devices PC · 1 Month Rs 325 — https://sastosubsnepal.tech/product/capcut-pro/
 - Muse AI (AI Tools): from Rs 50 — 1 Billion Tokens — No Warranty Rs 50; 1 Billion Tokens — Full Warranty Rs 250; 30 Billion Tokens Rs 499 — https://sastosubsnepal.tech/product/muse-ai/
-- Prime Video (Streaming): from Rs 99 — 1 Month Rs 99; 6 Months Rs 400 — https://sastosubsnepal.tech/product/prime-video/
+- Prime Video (Streaming): from Rs 99 — 1 Month Rs 99; 6 Months Rs 350 (1 month warranty only); 1 Month Full Account Rs 250; 6 Months Full Account Rs 450 (1 month warranty only) — https://sastosubsnepal.tech/product/prime-video/
 - Spotify Premium (Streaming): from Rs 300 — 1 Month Rs 300; 3 Months (Pre-activated account) Rs 399; 3 Months (Readymade) Rs 900; 6 Months Rs 1,600; 1 Year Rs 3,100 — https://sastosubsnepal.tech/product/spotify-premium/
-- ChatGPT Plus (AI Tools): from Rs 650 — Without Warranty · 1 Month Rs 650; With Warranty · 1 Month Rs 1,399 — https://sastosubsnepal.tech/product/chatgpt-plus/
-- ElevenLabs Starter (AI Tools): from Rs 300 — 1 Month Rs 300 — https://sastosubsnepal.tech/product/elevenlabs-starter/
+- ChatGPT Plus (AI Tools): from Rs 599 — Non-Warranty Rs 599; Business Warranty (activated on customer's Gmail) Rs 1,399; Original Plan Rs 3,500 — https://sastosubsnepal.tech/product/chatgpt-plus/
+- ElevenLabs Starter (AI Tools): from Rs 300 — Starter · 1 Month Rs 300; Creator · 1 Month Rs 399 — https://sastosubsnepal.tech/product/elevenlabs-starter/
 - Claude AI API Access (AI Tools): from Rs 75 — 2M tokens Rs 75; 10M tokens Rs 175; 50M tokens Rs 499; 100M tokens Rs 949 — https://sastosubsnepal.tech/product/claude-ai-api-access/
 - Gemini AI Pro (AI Tools): from Rs 350 — 3 Months Rs 350 [out of stock]; 18 Months Rs 1,499 [out of stock] — https://sastosubsnepal.tech/product/gemini-ai-pro/
 - Gemini Plus (AI Tools): from Rs 225 — 6 Months Rs 225 [out of stock] — https://sastosubsnepal.tech/product/gemini-plus/
@@ -59,7 +59,7 @@
 - QuillBot Premium (AI Tools): from Rs 599 — 1 Month Rs 599 — https://sastosubsnepal.tech/product/quillbot/
 - Suno AI Music (AI Tools): from Rs 1,699 — Pro · 1 Month Rs 1,699 — https://sastosubsnepal.tech/product/suno-ai/
 - Super Grok (AI Tools): from Rs 1,249 — 1 Month Rs 1,249 — https://sastosubsnepal.tech/product/super-grok/
-- ExpressVPN (Cloud & Office): from Rs 1,099 — 1 Month Rs 1,099 — https://sastosubsnepal.tech/product/expressvpn/
+- ExpressVPN (Cloud & Office): from Rs 350 — 1 Year (Mobile + PC, without warranty) Rs 350; 1 Month Rs 1,099 — https://sastosubsnepal.tech/product/expressvpn/
 - Google One (Cloud & Office): from Rs 3,000 — 1 Year Rs 3,000 — https://sastosubsnepal.tech/product/google-one/
 - McAfee Antivirus (Cloud & Office): from Rs 5,990 — 4 Years Rs 5,990 — https://sastosubsnepal.tech/product/mcafee-antivirus/
 - Microsoft 365 (Cloud & Office): from Rs 199 — Plus 1 Year Rs 199; 1 Month Rs 499; 1 Year Rs 5,000 — https://sastosubsnepal.tech/product/microsoft-365/
@@ -150,11 +150,13 @@
 ### Prime Video (https://sastosubsnepal.tech/product/prime-video/)
 - Brand: Amazon | Category: Streaming
 - Summary: Movies, series and Amazon Originals in HD quality.
-- Delivery: Save 67% on 1 Month (Rs 99) or 55% on 6 Months (Rs 400). Activation details arrive in your WhatsApp chat within 10 minutes of payment.
+- Delivery: Save 67% on 1 Month (Rs 99) or 61% on 6 Months (Rs 350). 6-month plans carry only 1 month warranty. Activation details arrive in your WhatsApp chat within 10 minutes of payment.
 - USD Comparison: Official Prime Video costs $5.99–$8.99/mo (~Rs 820–Rs 1,220/mo) and requires an international USD debit/credit card.
 - Plans:
   - 1 Month: Rs 99 (was Rs 299) [IN STOCK] — Save Rs 200 (67% off)
-  - 6 Months: Rs 400 (was Rs 897) [IN STOCK] — Only ~Rs 67/month · Save Rs 497
+  - 6 Months: Rs 350 (was Rs 897) [IN STOCK] — Only ~Rs 58/month · Save Rs 547 · 1 month warranty only
+  - 1 Month Full Account: Rs 250 [IN STOCK]
+  - 6 Months Full Account: Rs 450 [IN STOCK] — 1 month warranty only
 
 ### Spotify Premium (https://sastosubsnepal.tech/product/spotify-premium/)
 - Brand: Spotify | Category: Streaming
@@ -170,11 +172,12 @@
 ### ChatGPT Plus (https://sastosubsnepal.tech/product/chatgpt-plus/)
 - Brand: OpenAI | Category: AI Tools
 - Summary: Full ChatGPT Plus for one month, with Codex access.
-- Delivery: Two transparent 1-month tiers: With Warranty (Rs 1,399, includes 30-day activation warranty) or Without Warranty (Rs 650, lowest budget rate with no replacement/refund).
+- Delivery: Three plans: Non-Warranty (Rs 599, no replacement or refund), Business Warranty (Rs 1,399, activated on customer's Gmail) and Original Plan (Rs 3,500).
 - USD Comparison: Official OpenAI ChatGPT Plus costs $20/mo (~Rs 2,750/mo) plus bank dollar-card load fees — eating half of Nepal's $500 yearly card limit.
 - Plans:
-  - Without Warranty · 1 Month: Rs 650 (was Rs 2,500) [IN STOCK] — Stable budget account · No replacement or refund
-  - With Warranty · 1 Month: Rs 1,399 (was Rs 2,500) [IN STOCK] — Includes full 30-day activation warranty
+  - Non-Warranty: Rs 599 (was Rs 2,500) [IN STOCK] — 1 Month · No replacement or refund
+  - Business Warranty: Rs 1,399 (was Rs 2,500) [IN STOCK] — 1 Month · Activated on customer's Gmail
+  - Original Plan: Rs 3,500 [IN STOCK] — 1 Month
 
 ### ElevenLabs Starter (https://sastosubsnepal.tech/product/elevenlabs-starter/)
 - Brand: ElevenLabs | Category: AI Tools
@@ -182,7 +185,8 @@
 - Delivery: Includes 30,000 monthly credits for realistic AI voiceovers, dubbing and narration — delivered within 10 minutes on WhatsApp.
 - USD Comparison: Official ElevenLabs Starter costs $5/mo (~Rs 690/mo) on an international card. Get it in Nepal for Rs 300 in NPR.
 - Plans:
-  - 1 Month: Rs 300 [IN STOCK] — 30,000 credits a month for AI voice generation
+  - Starter · 1 Month: Rs 300 [IN STOCK] — 30,000 credits a month for AI voice generation
+  - Creator · 1 Month: Rs 399 [IN STOCK]
 
 ### Claude AI API Access (https://sastosubsnepal.tech/product/claude-ai-api-access/)
 - Brand: Anthropic | Category: AI Tools
@@ -333,6 +337,7 @@
 - Summary: ExpressVPN — premium high-speed VPN for streaming and privacy.
 - Delivery: Your ExpressVPN plan is activated after payment and the details are sent in the same WhatsApp chat.
 - Plans:
+  - 1 Year (Mobile + PC): Rs 350 [IN STOCK] — Without warranty
   - 1 Month: Rs 1,099 [IN STOCK]
 
 ### Google One (https://sastosubsnepal.tech/product/google-one/)

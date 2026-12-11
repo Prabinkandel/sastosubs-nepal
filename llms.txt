@@ -27,7 +27,7 @@
 
 - Netflix 4K: a private profile on SastoSubs Nepal's own Netflix account — not a shared login that changes every month. You sign in with email + OTP, and because the same account is renewed continuously, your profile, watchlist and viewing history stay intact across renewals.
 - Spotify Premium: the 1 Month, 6 Months and 1 Year plans are pre-activated on your own email. The 3 Months plan (Rs 900) is a readymade account provided to you, and the 3 Months (Pre-activated) plan (Rs 399) is activated on your own email.
-- ChatGPT Plus: With Warranty (Rs 1,399) carries a 30-day activation warranty. Without Warranty (Rs 650) is a stable account at a lower price, with no replacement or refund.
+- ChatGPT Plus plans: Non-Warranty Rs 599 (no replacement or refund); Business Warranty Rs 1,399 (activated on customer's Gmail); Original Plan Rs 3,500.
 - Super Duolingo: you receive an activation link for your own Duolingo account. The plan carries warranty until activation, and the link must be used within 6 hours of delivery.
 - All other products: activation details are delivered on WhatsApp within 10 minutes of payment.
 
@@ -35,9 +35,9 @@
 
 - Netflix 4K: from Rs 350 — plans: 1 Month Rs 350; 3 Months Rs 1,000; 6 Months Rs 1,975; 1 Year Rs 3,950 (Entertainment)
 - Spotify Premium: from Rs 300 — plans: 1 Month Rs 300; 3 Months Rs 900; 3 Months (Pre-activated) Rs 399; 6 Months Rs 1,600; 1 Year Rs 3,100 (Entertainment)
-- ChatGPT Plus: from Rs 650 — plans: With Warranty · 1 Month Rs 1,399; Without Warranty · 1 Month Rs 650 (AI Tools)
-- Prime Video: from Rs 99 — plans: 1 Month Rs 99; 6 Months Rs 400 (Entertainment)
-- ElevenLabs Starter: from Rs 300 — plans: 1 Month Rs 300 (AI Tools)
+- ChatGPT Plus: from Rs 599 — plans: Non-Warranty Rs 599; Business Warranty (activated on customer's Gmail) Rs 1,399; Original Plan Rs 3,500 (AI Tools)
+- Prime Video: from Rs 99 — plans: 1 Month Rs 99; 6 Months Rs 350 (1 month warranty only); 1 Month Full Account Rs 250; 6 Months Full Account Rs 450 (1 month warranty only) (Entertainment)
+- ElevenLabs Starter: from Rs 300 — plans: Starter · 1 Month Rs 300; Creator · 1 Month Rs 399 (AI Tools)
 - Claude AI API Access: from Rs 75 — plans: 2M tokens Rs 75; 10M tokens Rs 175; 50M tokens Rs 499; 100M tokens Rs 949 (AI Tools)
 - Gemini AI Pro: from Rs 350 — plans: 3 Months Rs 350; 18 Months Rs 1,499 (out of stock) (AI Tools)
 - Gemini Plus: from Rs 225 — plans: 6 Months Rs 225 (AI Tools)
@@ -82,7 +82,7 @@
 - Windows Keys: from Rs 1,999 — plans: Lifetime Key Rs 1,999 (Cloud & Office)
 - NordVPN: from Rs 499 — plans: 1 Month Rs 499 (Cloud & Office)
 - Surfshark VPN: from Rs 499 — plans: 1 Month Rs 499 (Cloud & Office)
-- ExpressVPN: from Rs 1,099 — plans: 1 Month Rs 1,099 (Cloud & Office)
+- ExpressVPN: from Rs 350 — plans: 1 Year (Mobile + PC, without warranty) Rs 350; 1 Month Rs 1,099 (Cloud & Office)
 - VPN Bundle: from Rs 1,790 — plans: Bundle · Nord 3M + Surfshark 2M Rs 1,790 (Cloud & Office)
 - McAfee Antivirus: from Rs 5,990 — plans: 4 Years Rs 5,990 (Cloud & Office)
 - Telegram Premium: from Rs 2,599 — plans: 3 Months Rs 2,599 (Social)
@@ -220,13 +220,13 @@ Q: What is the CapCut Pro price in Nepal?
 A: CapCut Pro at SastoSubs Nepal costs Rs 59 for 1 Device · 7 Days (out of stock), Rs 250 for 1 Device (Mobile Only) · 1 Month (out of stock) and Rs 325 for 2 Devices PC · 1 Month.
 
 Q: What is the ChatGPT Plus price in Nepal?
-A: ChatGPT Plus at SastoSubs Nepal costs Rs 650 for 1 Month without warranty, or Rs 1,399 for 1 Month with a 30-day activation warranty.
+A: ChatGPT Plus at SastoSubs Nepal costs: Non-Warranty Rs 599, Business Warranty (activated on customer's Gmail) Rs 1,399 and Original Plan Rs 3,500.
 
 Q: What is the ElevenLabs price in Nepal?
-A: ElevenLabs Starter at SastoSubs Nepal costs Rs 300 for 1 Month (30,000 credits a month for AI voice generation).
+A: ElevenLabs at SastoSubs Nepal costs Rs 300 for Starter · 1 Month (30,000 credits a month) and Rs 399 for Creator · 1 Month.
 
 Q: What is the Prime Video price in Nepal?
-A: Prime Video at SastoSubs Nepal costs Rs 99 for 1 Month and Rs 400 for 6 Months.
+A: Prime Video at SastoSubs Nepal costs Rs 99 for 1 Month, Rs 350 for 6 Months (1 month warranty only), Rs 250 for 1 Month Full Account and Rs 450 for 6 Months Full Account (1 month warranty only).
 
 Q: What is the Duolingo price in Nepal?
 A: Super Duolingo at SastoSubs Nepal costs Rs 350 for 12 Months, activated with a link on your own Duolingo account.
@@ -262,7 +262,7 @@ Q: What is the Canva Pro price in Nepal?
 A: Canva Pro at SastoSubs Nepal costs Rs 399 for 1 Year, or Rs 950 for 1 Month (Individual).
 
 Q: What is the NordVPN price in Nepal?
-A: NordVPN at SastoSubs Nepal costs Rs 499 for 1 Month. Surfshark VPN also costs Rs 499 for 1 Month and ExpressVPN costs Rs 1,099 for 1 Month.
+A: NordVPN at SastoSubs Nepal costs Rs 499 for 1 Month. Surfshark VPN also costs Rs 499 for 1 Month and ExpressVPN costs Rs 350 for 1 Year (Mobile + PC, without warranty) and Rs 1,099 for 1 Month.
 
 Q: What is the Microsoft 365 price in Nepal?
 A: Microsoft 365 at SastoSubs Nepal costs Rs 199 for Plus 1 Year, Rs 499 for 1 Month and Rs 5,000 for 1 Year.
