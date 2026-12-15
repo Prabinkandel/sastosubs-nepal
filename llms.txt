@@ -37,7 +37,7 @@
 - Spotify Premium: from Rs 300 — plans: 1 Month Rs 300; 3 Months Rs 900; 3 Months (Pre-activated) Rs 399; 6 Months Rs 1,600; 1 Year Rs 3,100 (Entertainment)
 - ChatGPT Plus: from Rs 599 — plans: Non-Warranty Rs 599; Business Warranty (activated on customer's Gmail) Rs 1,399; Original Plan Rs 3,500 (AI Tools)
 - Prime Video: from Rs 99 — plans: 1 Month Rs 99; 6 Months Rs 350 (1 month warranty only); 1 Month Full Account Rs 250; 6 Months Full Account Rs 450 (1 month warranty only) (Entertainment)
-- ElevenLabs Starter: from Rs 300 — plans: Starter · 1 Month Rs 300; Creator · 1 Month Rs 399 (AI Tools)
+- ElevenLabs Starter: from Rs 399 — plans: Starter · 1 Month Rs 399 (AI Tools)
 - Claude AI API Access: from Rs 75 — plans: 2M tokens Rs 75; 10M tokens Rs 175; 50M tokens Rs 499; 100M tokens Rs 949 (AI Tools)
 - Gemini AI Pro: from Rs 350 — plans: 3 Months Rs 350; 18 Months Rs 1,499 (out of stock) (AI Tools)
 - Gemini Plus: from Rs 225 — plans: 6 Months Rs 225 (AI Tools)
@@ -226,7 +226,7 @@ Q: What is the ChatGPT Plus price in Nepal?
 A: ChatGPT Plus at SastoSubs Nepal costs: Non-Warranty Rs 599, Business Warranty (activated on customer's Gmail) Rs 1,399 and Original Plan Rs 3,500.
 
 Q: What is the ElevenLabs price in Nepal?
-A: ElevenLabs at SastoSubs Nepal costs Rs 300 for Starter · 1 Month (30,000 credits a month) and Rs 399 for Creator · 1 Month.
+A: ElevenLabs at SastoSubs Nepal costs Rs 399 for Starter · 1 Month (30,000 credits a month).
 
 Q: What is the Prime Video price in Nepal?
 A: Prime Video at SastoSubs Nepal costs Rs 99 for 1 Month, Rs 350 for 6 Months (1 month warranty only), Rs 250 for 1 Month Full Account and Rs 450 for 6 Months Full Account (1 month warranty only).

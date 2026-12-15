@@ -39,7 +39,7 @@
 - Prime Video (Streaming): from Rs 99 — 1 Month Rs 99; 6 Months Rs 350 (1 month warranty only); 1 Month Full Account Rs 250; 6 Months Full Account Rs 450 (1 month warranty only) — https://sastosubsnepal.tech/product/prime-video/
 - Spotify Premium (Streaming): from Rs 300 — 1 Month Rs 300; 3 Months (Pre-activated account) Rs 399; 3 Months (Readymade) Rs 900; 6 Months Rs 1,600; 1 Year Rs 3,100 — https://sastosubsnepal.tech/product/spotify-premium/
 - ChatGPT Plus (AI Tools): from Rs 599 — Non-Warranty Rs 599; Business Warranty (activated on customer's Gmail) Rs 1,399; Original Plan Rs 3,500 — https://sastosubsnepal.tech/product/chatgpt-plus/
-- ElevenLabs Starter (AI Tools): from Rs 300 — Starter · 1 Month Rs 300; Creator · 1 Month Rs 399 — https://sastosubsnepal.tech/product/elevenlabs-starter/
+- ElevenLabs Starter (AI Tools): from Rs 399 — Starter · 1 Month Rs 399 — https://sastosubsnepal.tech/product/elevenlabs-starter/
 - Claude AI API Access (AI Tools): from Rs 75 — 2M tokens Rs 75; 10M tokens Rs 175; 50M tokens Rs 499; 100M tokens Rs 949 — https://sastosubsnepal.tech/product/claude-ai-api-access/
 - Gemini AI Pro (AI Tools): from Rs 350 — 3 Months Rs 350 [out of stock]; 18 Months Rs 1,499 [out of stock] — https://sastosubsnepal.tech/product/gemini-ai-pro/
 - Gemini Plus (AI Tools): from Rs 225 — 6 Months Rs 225 [out of stock] — https://sastosubsnepal.tech/product/gemini-plus/
@@ -186,11 +186,10 @@
 - Brand: ElevenLabs | Category: AI Tools
 - Summary: 30,000 credits a month for AI voice generation.
 - Delivery: Includes 30,000 monthly credits for realistic AI voiceovers, dubbing and narration — delivered within 10 minutes on WhatsApp.
-- USD Comparison: Official ElevenLabs Starter costs $5/mo (~Rs 690/mo) on an international card. Get it in Nepal for Rs 300 in NPR.
+- USD Comparison: Official ElevenLabs Starter costs $5/mo (~Rs 690/mo) on an international card. Get it in Nepal for Rs 399 in NPR.
 - Plans:
-  - Starter · 1 Month: Rs 300 [IN STOCK] — 30,000 credits a month for AI voice generation
-  - Creator · 1 Month: Rs 399 [IN STOCK]
-
+  - Starter · 1 Month: Rs 399 [IN STOCK] — 30,000 credits a month for AI voice generation
+  
 ### Claude AI API Access (https://sastosubsnepal.tech/product/claude-ai-api-access/)
 - Brand: Anthropic | Category: AI Tools
 - Summary: API credits for Claude, priced per token pack.
