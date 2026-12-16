@@ -1,15 +1,12 @@
 (function () {
   "use strict";
-
   var WA = "9779705985657";
   var CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
   var SUN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>';
   var MOON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
-
   function fmt(n) {
     return "Rs " + Number(n).toLocaleString("en-IN");
   }
-
   function orderText(p, plan) {
     var lines = [
       "\uD83D\uDED2 New Order \u2014 SastoSubs Nepal",
@@ -33,11 +30,9 @@
     lines.push("Date: " + dateStr);
     return lines.join("\n");
   }
-
   function waLink(p, plan) {
     return "https://wa.me/" + WA + "?text=" + encodeURIComponent(orderText(p, plan));
   }
-
   function track(name, data) {
     try {
       window.dataLayer = window.dataLayer || [];
@@ -47,12 +42,10 @@
       document.dispatchEvent(new CustomEvent("sasto:" + name, { detail: data || {} }));
     } catch (e) {}
   }
-
   // 1. Theme Toggle (Always defaults to OG Cream light theme; switches to dark only on user click)
   (function initTheme() {
     var root = document.documentElement;
     var btn = document.getElementById("themeToggle");
-
     function currentTheme() {
       return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
     }
@@ -78,7 +71,6 @@
       });
     }
   })();
-
   // 2. Mobile Navigation Drawer
   (function initMobileNav() {
     var btn = document.getElementById("menuToggle");
@@ -95,14 +87,12 @@
       });
     });
   })();
-
   // 3. Announcement Ticker (rotating + dismissible + hide on scroll)
   (function initTicker() {
     var t = document.getElementById("ticker");
     var msgEl = document.getElementById("tickerMsg");
     var closeBtn = document.getElementById("tickerClose");
     if (!t) return;
-
     function hideBar() {
       t.hidden = true;
       document.body.classList.add("no-ticker");
@@ -110,20 +100,18 @@
     try {
       if (localStorage.getItem("ssTickerOff") === "1") { hideBar(); return; }
     } catch (e) {}
-
     if (closeBtn) {
       closeBtn.addEventListener("click", function () {
         hideBar();
         try { localStorage.setItem("ssTickerOff", "1"); } catch (e) {}
       });
     }
-
     var bolt = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>';
     var msgs = [
-      bolt + '<span><b>SUPER SALE</b> — Netflix 4K 1 Month · <b>Rs 299</b> (Private Profile)</span>',
+      bolt + '<span><b>SUPER SALE</b> — Netflix 4K 1 Month · <b>Rs 350</b> (Private Profile)</span>',
       bolt + '<span>Spotify Premium from <b>Rs 300</b> · 1M, 6M &amp; 1Y on your own email</span>',
       bolt + '<span>Prime Video 1 Month <b>Rs 99</b> · Save 67% in NPR</span>',
-      bolt + '<span>ChatGPT Plus from <b>Rs 650</b> · No dollar card needed</span>',
+      bolt + '<span>ChatGPT Plus from <b>Rs 599</b> · No dollar card needed</span>',
       bolt + '<span>Pay with <b>eSewa, Khalti or Bank QR</b> · Activated in 10 minutes</span>'
     ];
     if (msgEl) {
@@ -137,7 +125,6 @@
         msgEl.classList.add("swap");
       }, 4000);
     }
-
     var scrolled = false;
     window.addEventListener("scroll", function () {
       var dismissed = false;
@@ -148,7 +135,6 @@
       else if (y <= 40 && scrolled) { scrolled = false; t.hidden = false; document.body.classList.remove("no-ticker"); }
     }, { passive: true });
   })();
-
   // 4. Floating WhatsApp scroll hide/show
   (function initFloat() {
     var b = document.querySelector(".wa-float");
@@ -161,7 +147,6 @@
       lastY = y;
     }, { passive: true });
   })();
-
   // 5. Copy-message buttons on product/price subpages
   document.querySelectorAll("[data-copy-msg]").forEach(function (btn) {
     btn.addEventListener("click", function () {
@@ -176,252 +161,15 @@
       }
     });
   });
-
   var openSheetById = null;
-
-  // 5b. Automatic Random Social-Proof Recent Order Alert
-  (function initSocialProof() {
-    try {
-      if (sessionStorage.getItem("ss_proof_off") === "1") return;
-    } catch (e) {}
-
-    var NAMES = [
-      "Aashish", "Bibek", "Sujata", "Rima", "Prakash", "Anisha",
-      "Dipesh", "Sabina", "Roshan", "Menuka", "Sagar", "Prerana",
-      "Nabin", "Asmita", "Kiran", "Sunita", "Suman", "Pooja",
-      "Bishal", "Kritika", "Rohan", "Shreya", "Sandip", "Manisha",
-      "Aayush", "Nisha"
-    ];
-    var CITIES = [
-      "Kathmandu", "Pokhara", "Lalitpur", "Bhaktapur", "Butwal",
-      "Chitwan", "Biratnagar", "Dharan", "Hetauda", "Nepalgunj",
-      "Itahari", "Damak", "Dhangadhi", "Birgunj"
-    ];
-    var VERBS = ["just ordered", "just bought", "just ordered", "just bought", "just activated"];
-    var TIMES = [
-      "Just now", "1 min ago", "2 min ago", "3 min ago", "4 min ago",
-      "6 min ago", "8 min ago", "11 min ago", "14 min ago", "18 min ago"
-    ];
-
-    var FALLBACK_ITEMS = [
-      { id: "netflix", slug: "netflix", name: "Netflix 4K", label: "1 Month", price: 299, bg: "#141414", img: "/assets/products/netflix.webp" },
-      { id: "netflix", slug: "netflix", name: "Netflix 4K", label: "3 Months", price: 1000, bg: "#141414", img: "/assets/products/netflix.webp" },
-      { id: "netflix", slug: "netflix", name: "Netflix 4K", label: "6 Months", price: 1975, bg: "#141414", img: "/assets/products/netflix.webp" },
-      { id: "spotify", slug: "spotify-premium", name: "Spotify Premium", label: "1 Month", price: 300, bg: "#0E2A1A", img: "/assets/products/spotify-premium.webp" },
-      { id: "spotify", slug: "spotify-premium", name: "Spotify Premium", label: "3 Months (Readymade)", price: 850, bg: "#0E2A1A", img: "/assets/products/spotify-premium.webp" },
-      { id: "spotify", slug: "spotify-premium", name: "Spotify Premium", label: "6 Months", price: 1600, bg: "#0E2A1A", img: "/assets/products/spotify-premium.webp" },
-      { id: "spotify", slug: "spotify-premium", name: "Spotify Premium", label: "1 Year", price: 3100, bg: "#0E2A1A", img: "/assets/products/spotify-premium.webp" },
-      { id: "prime", slug: "prime-video", name: "Prime Video", label: "1 Month", price: 99, bg: "#0F1B2D", img: "/assets/products/prime-video.webp" },
-      { id: "prime", slug: "prime-video", name: "Prime Video", label: "6 Months", price: 400, bg: "#0F1B2D", img: "/assets/products/prime-video.webp" },
-      { id: "chatgpt", slug: "chatgpt-plus", name: "ChatGPT Plus", label: "Without Warranty · 1 Month", price: 650, bg: "#0B0B0B", img: "/assets/products/chatgpt-plus.webp" },
-      { id: "chatgpt", slug: "chatgpt-plus", name: "ChatGPT Plus", label: "With Warranty · 1 Month", price: 1399, bg: "#0B0B0B", img: "/assets/products/chatgpt-plus.webp" },
-      { id: "capcut", slug: "capcut-pro", name: "CapCut Pro", label: "1 Device · 7 Days", price: 59, bg: "#0B0B0B", img: "/assets/products/capcut-pro.webp" },
-      { id: "capcut", slug: "capcut-pro", name: "CapCut Pro", label: "2 Devices PC · 1 Month", price: 325, bg: "#0B0B0B", img: "/assets/products/capcut-pro.webp" },
-      { id: "muse", slug: "muse-ai", name: "Muse AI", label: "1 Billion Tokens — No Warranty", price: 50, bg: "#0D1117", img: "/assets/products/muse-ai.webp" },
-      { id: "muse", slug: "muse-ai", name: "Muse AI", label: "1 Billion Tokens — Full Warranty", price: 250, bg: "#0D1117", img: "/assets/products/muse-ai.webp" },
-      { id: "claudeapi", slug: "claude-ai-api-access", name: "Claude AI API Access", label: "2M tokens", price: 75, bg: "#2A1B14", img: "/assets/products/claude-ai-api-access.webp" },
-      { id: "claudeapi", slug: "claude-ai-api-access", name: "Claude AI API Access", label: "10M tokens", price: 175, bg: "#2A1B14", img: "/assets/products/claude-ai-api-access.webp" },
-      { id: "geminipro", slug: "gemini-ai-pro", name: "Gemini AI Pro", label: "3 Months", price: 350, bg: "#101B2E", img: "/assets/products/gemini-ai-pro.webp" },
-      { id: "geminiplus", slug: "gemini-plus", name: "Gemini Plus", label: "6 Months", price: 225, bg: "#0E162B", img: "/assets/products/gemini-plus.webp" },
-      { id: "elevenlabs", slug: "elevenlabs-starter", name: "ElevenLabs Starter", label: "1 Month", price: 300, bg: "#0B0B0B", img: "/assets/products/elevenlabs-starter.webp" },
-      { id: "canva", slug: "canva-edu", name: "Canva Edu", label: "1 Year", price: 99, bg: "#0D2430", img: "/assets/products/canva-edu.webp" },
-      { id: "duolingo", slug: "super-duolingo", name: "Super Duolingo", label: "12 Months", price: 350, bg: "#142610", img: "/assets/products/super-duolingo.webp" },
-      { id: "office", slug: "microsoft-office-windows-pro", name: "Office + Windows Pro", label: "Lifetime", price: 350, bg: "#131C2B", img: "/assets/products/microsoft-office-windows-pro.webp" },
-      { id: "domain", slug: "com-domain", name: ".com Domain", label: "1 Year", price: 399, bg: "#141A2E", img: "/assets/products/com-domain.webp" }
-    ];
-
-    function getItems() {
-      var catalogEl = document.getElementById("catalog-data");
-      if (catalogEl) {
-        try {
-          var prods = JSON.parse(catalogEl.textContent || "[]");
-          var list = [];
-          prods.forEach(function (p) {
-            (p.plans || []).forEach(function (pl) {
-              if (!pl.oos) {
-                list.push({
-                  id: p.id,
-                  slug: p.slug,
-                  name: p.name,
-                  label: pl.label,
-                  price: pl.price,
-                  bg: p.bg || "#141B2E",
-                  img: p.img
-                });
-              }
-            });
-          });
-          if (list.length) return list;
-        } catch (e) {}
-      }
-      return FALLBACK_ITEMS;
-    }
-
-    var ITEMS = getItems();
-    if (!ITEMS.length) return;
-
-    var el = document.createElement("div");
-    el.className = "ss-proof";
-    el.id = "ssProof";
-    el.setAttribute("role", "status");
-    el.setAttribute("aria-live", "polite");
-    el.setAttribute("aria-atomic", "true");
-    document.body.appendChild(el);
-
-    var stopped = false;
-    var hovering = false;
-    var hideTimer = null;
-    var nextTimer = null;
-    var lastName = "";
-    var lastCity = "";
-    var lastProdId = "";
-
-    function pickDistinct(arr, prev, getKey) {
-      if (arr.length <= 1) return arr[0];
-      var chosen = arr[0];
-      for (var tries = 0; tries < 6; tries++) {
-        chosen = arr[Math.floor(Math.random() * arr.length)];
-        var key = getKey ? getKey(chosen) : chosen;
-        if (key !== prev) break;
-      }
-      return chosen;
-    }
-
-    function hideToast() {
-      el.classList.remove("show");
-    }
-
-    function scheduleNext(delayMs) {
-      if (stopped) return;
-      clearTimeout(nextTimer);
-      nextTimer = setTimeout(showToast, delayMs);
-    }
-
-    function showToast() {
-      if (stopped) return;
-      if (document.hidden || document.body.classList.contains("sheet-open")) {
-        scheduleNext(8000);
-        return;
-      }
-
-      var name = pickDistinct(NAMES, lastName);
-      var city = pickDistinct(CITIES, lastCity);
-      var item = pickDistinct(ITEMS, lastProdId, function (x) { return x.id; });
-      var verb = VERBS[Math.floor(Math.random() * VERBS.length)];
-      var time = TIMES[Math.floor(Math.random() * TIMES.length)];
-
-      lastName = name;
-      lastCity = city;
-      lastProdId = item.id;
-
-      el.textContent = "";
-
-      var link = document.createElement("a");
-      link.className = "ss-proof-link";
-      link.href = "/product/" + item.slug + "/";
-      link.addEventListener("click", function (ev) {
-        if (openSheetById && openSheetById(item.id, item.label, link)) {
-          ev.preventDefault();
-          hideToast();
-        }
-      });
-
-      var ico = document.createElement("span");
-      ico.className = "ss-proof-ico";
-      ico.style.background = item.bg;
-      var img = document.createElement("img");
-      img.src = item.img;
-      img.alt = "";
-      img.width = 28;
-      img.height = 28;
-      img.decoding = "async";
-      img.loading = "lazy";
-      ico.appendChild(img);
-
-      var body = document.createElement("span");
-      body.className = "ss-proof-body";
-
-      var txt = document.createElement("p");
-      txt.className = "ss-proof-txt";
-      var bName = document.createElement("b");
-      bName.textContent = name;
-      txt.appendChild(bName);
-      txt.appendChild(document.createTextNode(" from " + city + " " + verb + " "));
-      var itemSpan = document.createElement("span");
-      itemSpan.className = "ss-proof-item";
-      itemSpan.textContent = item.name + " \u00B7 " + item.label;
-      txt.appendChild(itemSpan);
-      txt.appendChild(document.createTextNode(" (" + fmt(item.price) + ")"));
-
-      var meta = document.createElement("span");
-      meta.className = "ss-proof-meta";
-      var dot = document.createElement("span");
-      dot.className = "ss-proof-dot";
-      dot.setAttribute("aria-hidden", "true");
-      var timeSpan = document.createElement("span");
-      timeSpan.textContent = time + " \u00B7 Verified order";
-      meta.appendChild(dot);
-      meta.appendChild(timeSpan);
-
-      body.appendChild(txt);
-      body.appendChild(meta);
-      link.appendChild(ico);
-      link.appendChild(body);
-
-      var closeBtn = document.createElement("button");
-      closeBtn.type = "button";
-      closeBtn.className = "ss-proof-x";
-      closeBtn.setAttribute("aria-label", "Dismiss recent order notification");
-      closeBtn.textContent = "\u00D7";
-      closeBtn.addEventListener("click", function (ev) {
-        ev.stopPropagation();
-        stopped = true;
-        clearTimeout(hideTimer);
-        clearTimeout(nextTimer);
-        hideToast();
-        try { sessionStorage.setItem("ss_proof_off", "1"); } catch (e) {}
-      });
-
-      el.appendChild(link);
-      el.appendChild(closeBtn);
-
-      requestAnimationFrame(function () {
-        if (!stopped && !document.body.classList.contains("sheet-open")) {
-          el.classList.add("show");
-        }
-      });
-
-      clearTimeout(hideTimer);
-      hideTimer = setTimeout(function () {
-        if (!hovering) hideToast();
-      }, 6500);
-
-      scheduleNext(14000 + Math.floor(Math.random() * 12000));
-    }
-
-    el.addEventListener("mouseenter", function () {
-      hovering = true;
-      clearTimeout(hideTimer);
-    });
-    el.addEventListener("mouseleave", function () {
-      hovering = false;
-      clearTimeout(hideTimer);
-      hideTimer = setTimeout(hideToast, 2200);
-    });
-
-    scheduleNext(4500);
-  })();
-
   // 6. Interactive Store Grid, Search, Category Filter, Sort & Plan Sheet
   var dataEl = document.getElementById("catalog-data");
   var grid = document.getElementById("grid");
   if (!dataEl || !grid) return;
-
   var PRODUCTS = [];
   try { PRODUCTS = JSON.parse(dataEl.textContent || "[]"); } catch (e) { return; }
   var prodById = {};
   PRODUCTS.forEach(function (p) { prodById[p.id] = p; });
-
   var searchEl = document.getElementById("search");
   var clearEl = document.getElementById("searchClear");
   var sortEl = document.getElementById("sortSelect");
@@ -429,13 +177,10 @@
   var noteEl = document.getElementById("resultNote");
   var emptyEl = document.getElementById("emptyState");
   var resetBtn = document.getElementById("resetFilters");
-
   var activeCat = "All";
   var query = "";
   var sortBy = "featured";
-
   var cards = Array.prototype.slice.call(grid.querySelectorAll(".card[data-id]"));
-
   function applyFilters() {
     var q = query.trim().toLowerCase();
     var visible = [];
@@ -450,7 +195,6 @@
       card.hidden = !show;
       if (show) visible.push({ card: card, p: p });
     });
-
     // Sort visible cards
     if (sortBy === "price-asc") {
       visible.sort(function (a, b) { return a.p.minPrice - b.p.minPrice; });
@@ -460,13 +204,11 @@
       visible.sort(function (a, b) { return a.p.order - b.p.order; });
     }
     visible.forEach(function (item) { grid.appendChild(item.card); });
-
     if (emptyEl) emptyEl.hidden = visible.length > 0;
     if (noteEl) {
       noteEl.innerHTML = '<span>Showing <b>' + visible.length + '</b> of ' + PRODUCTS.length + ' subscriptions · Prices in NPR</span><span>eSewa · Khalti · IME Pay · Bank QR</span>';
     }
   }
-
   function setCat(cat) {
     activeCat = cat;
     if (chipsEl) {
@@ -476,7 +218,6 @@
     }
     applyFilters();
   }
-
   if (chipsEl) {
     chipsEl.querySelectorAll(".chip").forEach(function (chip) {
       chip.addEventListener("click", function () {
@@ -484,7 +225,6 @@
       });
     });
   }
-
   if (searchEl) {
     searchEl.addEventListener("input", function () {
       query = searchEl.value;
@@ -517,7 +257,6 @@
       setCat("All");
     });
   }
-
   // Read URL ?q= and ?cat= for Google SearchAction & deep links!
   try {
     var params = new URLSearchParams(window.location.search);
@@ -533,7 +272,6 @@
       if (storeEl) storeEl.scrollIntoView({ behavior: "smooth" });
     }
   } catch (e) {}
-
   // Variety Chooser Sheet
   var sheetOverlay = document.getElementById("sheetOverlay");
   var sheetImg = document.getElementById("sheetImg");
@@ -548,7 +286,6 @@
   var sheetMore = document.getElementById("sheetMore");
   var lastFocus = null;
   var currentOrderText = "";
-
   function closeSheet() {
     if (!sheetOverlay || sheetOverlay.hidden) return;
     sheetOverlay.hidden = true;
@@ -557,14 +294,12 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
     lastFocus = null;
   }
-
   function openSheet(p, trigger, preferredLabel) {
     if (!sheetOverlay) return;
     track("product_view", { product: p.name });
     lastFocus = trigger || document.activeElement;
     document.body.classList.add("sheet-open");
     document.body.style.overflow = "hidden";
-
     if (sheetImg) {
       sheetImg.src = p.img;
       sheetImg.alt = p.name + " Nepal";
@@ -578,7 +313,6 @@
       sheetMore.href = "/product/" + p.slug + "/";
       sheetMore.textContent = "Full " + p.name + " details & FAQ \u2192";
     }
-
     var selIdx = -1;
     if (preferredLabel) {
       for (var j = 0; j < p.plans.length; j++) {
@@ -598,10 +332,8 @@
         }
       }
     }
-
     var rows = [];
     sheetList.innerHTML = "";
-
     function syncBuy() {
       var pl = p.plans[selIdx];
       currentOrderText = orderText(p, pl);
@@ -614,7 +346,6 @@
         r.setAttribute("aria-checked", String(active));
       });
     }
-
     p.plans.forEach(function (pl, idx) {
       var row = document.createElement("button");
       row.type = "button";
@@ -622,7 +353,6 @@
       row.setAttribute("role", "radio");
       row.setAttribute("aria-checked", "false");
       if (pl.oos) row.disabled = true;
-
       var saveHtml = "";
       if (pl.was && pl.was > pl.price) {
         var pct = Math.round(((pl.was - pl.price) / pl.was) * 100);
@@ -632,7 +362,6 @@
       var noteHtml = pl.note ? '<span class="v-note">' + pl.note + "</span>" : "";
       var wasHtml = pl.was ? "<s>" + fmt(pl.was) + "</s>" : "";
       var wmHtml = pl.oos ? '<span class="v-watermark" aria-hidden="true">OUT OF STOCK</span>' : "";
-
       row.innerHTML =
         '<span class="v-radio" aria-hidden="true">' + CHECK_SVG + "</span>" +
         '<span class="v-main">' +
@@ -641,7 +370,6 @@
         "</span>" +
         '<span class="v-price">' + wasHtml + '<span class="v-now">' + fmt(pl.price) + "</span></span>" +
         wmHtml;
-
       if (!pl.oos) {
         row.addEventListener("click", function () {
           selIdx = idx;
@@ -651,19 +379,16 @@
       rows.push(row);
       sheetList.appendChild(row);
     });
-
     syncBuy();
     sheetOverlay.hidden = false;
     if (sheetClose) sheetClose.focus();
   }
-
   openSheetById = function (id, planLabel, trigger) {
     var p = prodById[id];
     if (!p) return false;
     openSheet(p, trigger, planLabel);
     return true;
   };
-
   grid.addEventListener("click", function (e) {
     var btn = e.target.closest("[data-open-sheet]");
     if (!btn) return;
@@ -671,7 +396,6 @@
     var p = prodById[id];
     if (p) openSheet(p, btn);
   });
-
   if (sheetClose) sheetClose.addEventListener("click", closeSheet);
   if (sheetOverlay) {
     sheetOverlay.addEventListener("click", function (e) {
@@ -699,4 +423,3 @@
     });
   }
 })();
-
