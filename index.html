@@ -4,9 +4,11 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<meta content="light dark" name="color-scheme"/>
-<meta content="#FBF7F2" media="(prefers-color-scheme: light)" name="theme-color"/>
-<meta content="#0F1420" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<meta content="light" name="color-scheme"/>
+<meta content="#FBF7F2" name="theme-color"/>
+<script>
+try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.dataset.theme = "dark"; } catch {}
+</script>
 <meta content="Compare 83 digital products in Nepal, including Netflix 4K, Spotify Premium and ChatGPT Plus. Check NPR prices and order via WhatsApp with local payment." name="description"/>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
 <link href="https://sastosubsnepal.tech/" rel="canonical"/>
@@ -74,8 +76,8 @@
     --strip-h:0px; --ticker-h:38px;
   }
   /* dark variant: the same light theme inverted cleanly */
-  @media (prefers-color-scheme: dark){
-    :root{
+  :root[data-theme="dark"]{
+    &{
       color-scheme: dark;
       --bg:#0F1420;
       --bg-2:#0B0F19;
@@ -218,7 +220,7 @@
       linear-gradient(155deg, #fff6f6 0%, #ffffff 58%, #fffafa 100%);
     box-shadow:0 1px 2px rgba(23,20,16,.04), 0 14px 30px -20px rgba(200,20,28,.22);
   }
-  @media (prefers-color-scheme: dark){
+  :root[data-theme="dark"]{
     .hero-panel{
       background:
         radial-gradient(420px 200px at 100% 0%, rgba(232,38,45,.16), transparent 62%),
@@ -462,7 +464,7 @@
     color:var(--red); margin-bottom:10px;
     box-shadow:inset 0 0 0 1px rgba(232,38,45,.08);
   }
-  @media (prefers-color-scheme: dark){ .perk-icon{background:linear-gradient(135deg, rgba(232,38,45,.22), rgba(245,166,35,.18)); color:#ff858c} }
+  :root[data-theme="dark"]{ .perk-icon{background:linear-gradient(135deg, rgba(232,38,45,.22), rgba(245,166,35,.18)); color:#ff858c} }
   .perk-icon svg{width:19px; height:19px}
   .perk h3{font-weight:800; letter-spacing:-.015em; font-size:14.5px; line-height:1.25; margin:0 0 5px}
   @media (min-width:640px){ .perk h3{font-size:15.5px} }
@@ -539,14 +541,14 @@
     background-image:radial-gradient(rgba(20,27,46,.045) 1px, transparent 1.4px);
     background-size:22px 22px;
   }
-  @media (prefers-color-scheme: dark){
+  :root[data-theme="dark"]{
     body{background-image:radial-gradient(rgba(251,247,242,.05) 1px, transparent 1.4px)}
   }
   ::selection{background:var(--amber); color:#141B2E}
 
   /* header: ink pass-punch brand mark */
   .brand-mark{background:#141B2E; color:#FBF7F2; border-radius:50% 50% 50% 7px; box-shadow:inset 0 0 0 2px #141B2E, inset 0 0 0 3.5px rgba(245,166,35,.85)}
-  @media (prefers-color-scheme: dark){ .brand-mark{background:#FBF7F2; color:#141B2E; box-shadow:inset 0 0 0 2px #FBF7F2, inset 0 0 0 3.5px rgba(232,38,45,.8)} }
+  :root[data-theme="dark"]{ .brand-mark{background:#FBF7F2; color:#141B2E; box-shadow:inset 0 0 0 2px #FBF7F2, inset 0 0 0 3.5px rgba(232,38,45,.8)} }
   .brand-name small{color:var(--red-text)}
   .topbar .btn-wa{border-radius:999px}
 
@@ -567,7 +569,7 @@
     pointer-events:none; user-select:none;
   }
   @media (min-width:640px){ .hero-panel::after{font-size:300px; right:10px; top:-70px} }
-  @media (prefers-color-scheme: dark){
+  :root[data-theme="dark"]{
     .hero-panel{
       border-color:#3D4A6B;
       background:
@@ -590,12 +592,12 @@
   .hero-stat:nth-child(1){transform:rotate(-1.4deg)}
   .hero-stat:nth-child(2){transform:rotate(1.1deg)}
   .hero-stat:nth-child(3){transform:rotate(-.7deg)}
-  @media (prefers-color-scheme: dark){ .hero-stat{background:#232B42; border-color:#4A5878} }
+  :root[data-theme="dark"]{ .hero-stat{background:#232B42; border-color:#4A5878} }
   .hero-stat svg{color:var(--red)}
   /* Browse = solid ink pill, red on hover */
   .hero-cta{background:#141B2E; color:#FBF7F2; border-radius:999px; box-shadow:0 12px 22px -12px rgba(20,27,46,.6); padding:12px 22px}
   .hero-cta:hover{background:var(--red)}
-  @media (prefers-color-scheme: dark){ .hero-cta{background:#FBF7F2; color:#141B2E} .hero-cta:hover{background:var(--red); color:#fff} }
+  :root[data-theme="dark"]{ .hero-cta{background:#FBF7F2; color:#141B2E} .hero-cta:hover{background:var(--red); color:#fff} }
 
   /* ---------- section headings: red ticket-notch bullet ---------- */
   h2.sec-title{display:flex; align-items:center; gap:11px; letter-spacing:-.03em}
@@ -661,20 +663,20 @@
   }
   .pchip{background:transparent; border:none; border-radius:10px; flex:1 1 auto}
   .pchip[aria-pressed="true"]{background:#141B2E; color:#FBF7F2; box-shadow:0 3px 8px -3px rgba(20,27,46,.5)}
-  @media (prefers-color-scheme: dark){ .pchip[aria-pressed="true"]{background:#FBF7F2; color:#141B2E} }
+  :root[data-theme="dark"]{ .pchip[aria-pressed="true"]{background:#FBF7F2; color:#141B2E} }
   .price-row .now{color:var(--ink); letter-spacing:-.02em}
   .order-btn{border-radius:11px; box-shadow:0 8px 16px -10px rgba(20,27,46,.55)}
 
   /* category chips: ink when active (red stays the accent, not the fill) */
   .chip[aria-pressed="true"]{background:#141B2E; border-color:#141B2E; color:#FBF7F2}
-  @media (prefers-color-scheme: dark){ .chip[aria-pressed="true"]{background:#FBF7F2; border-color:#FBF7F2; color:#141B2E} }
+  :root[data-theme="dark"]{ .chip[aria-pressed="true"]{background:#FBF7F2; border-color:#FBF7F2; color:#141B2E} }
   .search input{border-radius:14px; background:var(--card)}
   .search input:focus{box-shadow:0 0 0 3px rgba(245,166,35,.35); border-color:var(--amber)}
 
   /* ---------- supporting sections in the pass language ---------- */
   .step{border:1.5px dashed var(--line-strong); border-radius:16px; background:var(--card)}
   .step .num{background:#141B2E; color:#FBF7F2; border-radius:9px; transform:rotate(-4deg); box-shadow:0 5px 10px -5px rgba(20,27,46,.5)}
-  @media (prefers-color-scheme: dark){ .step .num{background:#FBF7F2; color:#141B2E} }
+  :root[data-theme="dark"]{ .step .num{background:#FBF7F2; color:#141B2E} }
   .perk{border:1px solid var(--line)}
   .perk-icon{color:var(--red)}
   .final{border:1.5px dashed var(--line-strong); background:var(--card-2); border-radius:18px}
@@ -738,7 +740,7 @@
   .variety-row:hover{border-color:var(--muted)}
   .variety-row:active{transform:scale(.99)}
   .variety-row.is-current{border-color:#141B2E; background:var(--card); box-shadow:0 4px 12px -6px rgba(20,27,46,.35)}
-  @media (prefers-color-scheme: dark){ .variety-row.is-current{border-color:#FBF7F2} }
+  :root[data-theme="dark"]{ .variety-row.is-current{border-color:#FBF7F2} }
   .v-main{flex:1; min-width:0; display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px}
   .v-label{font-weight:800; font-size:15px; line-height:1.3; letter-spacing:-.01em}
   .v-badge{
@@ -761,7 +763,7 @@
     border-color:#141B2E; background:var(--card);
     box-shadow:0 0 0 1.5px #141B2E, 0 6px 14px -8px rgba(20,27,46,.4);
   }
-  @media (prefers-color-scheme: dark){
+  :root[data-theme="dark"]{
     .variety-row.is-selected{border-color:#FBF7F2; box-shadow:0 0 0 1.5px #FBF7F2, 0 6px 14px -8px rgba(0,0,0,.7)}
   }
   .v-radio{
@@ -824,7 +826,7 @@
     border:2.5px solid rgba(192,15,24,.5); border-radius:7px;
     padding:6px 16px 5px;
   }
-  @media (prefers-color-scheme: dark){
+  :root[data-theme="dark"]{
     .v-watermark{color:rgba(255,110,118,.62); border-color:rgba(255,110,118,.55)}
   }
   .v-oos{
@@ -854,7 +856,7 @@
   gtag('js', new Date());
   gtag('config', 'G-RHK2W9D0TN');
 </script>
-<link href="/assets/refine.css?v=1" rel="stylesheet"/></head>
+<link href="/assets/refine.css?v=2" rel="stylesheet"/></head>
 <body>
 <div aria-label="Latest offers" class="ticker" role="region">
 <div class="ticker-in"><span class="ticker-msg" id="tickerMsg">🔥 <b>SUPER SALE</b> — Netflix 4K 1 Month · <b>Rs 350</b></span></div>
@@ -870,6 +872,27 @@
 <a href="#how">How it works</a>
 <a href="#faq">FAQ</a>
 <a href="/blog/">Buying guides</a></nav>
+<button type="button" class="store-theme" aria-label="Switch to dark theme">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></g></svg>
+</button>
+<script>
+(function () {
+  const root = document.documentElement;
+  const button = document.querySelector(".store-theme");
+  function syncTheme() {
+    const dark = root.dataset.theme === "dark";
+    button.setAttribute("aria-label", dark ? "Switch to cream theme" : "Switch to dark theme");
+    document.querySelector('meta[name="theme-color"]').content = dark ? "#0F1420" : "#FBF7F2";
+  }
+  syncTheme();
+  button.addEventListener("click", function () {
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    try { localStorage.setItem("ssTheme", next); } catch {}
+    syncTheme();
+  });
+})();
+</script>
 <a aria-label="Need help? Contact on WhatsApp" class="btn btn-wa" href="https://wa.me/9779705985657?text=Hi%20SastoSubs%20Nepal%2C%20I%20have%20a%20question%20about%20a%20subscription." rel="noopener" target="_blank">
 <svg aria-hidden="true" fill="currentColor" height="16" viewbox="0 0 24 24" width="16"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29"></path></svg>
 <span class="wa-short">Need help?</span><span class="wa-full">Need help? Contact on WhatsApp</span>
