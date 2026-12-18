@@ -856,7 +856,7 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
   gtag('js', new Date());
   gtag('config', 'G-RHK2W9D0TN');
 </script>
-<link href="/assets/refine.css?v=2" rel="stylesheet"/><link href="/assets/brand-art.css?v=1" rel="stylesheet"/>
+<link href="/assets/refine.css?v=3" rel="stylesheet"/><link href="/assets/brand-art.css?v=1" rel="stylesheet"/>
 </head>
 <body>
 <div aria-label="Latest offers" class="ticker" role="region">
@@ -869,7 +869,8 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
 <span class="brand-name">SastoSubs Nepal<small>POKHARA · NEPAL</small></span>
 </a>
 <nav aria-label="Main" class="nav">
-<a href="#store">Store</a>
+<a href="#store">Subscriptions</a>
+<a href="#games">Games</a>
 <a href="#how">How it works</a>
 <a href="#faq">FAQ</a>
 <a href="/blog/">Buying guides</a></nav>
@@ -894,9 +895,9 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
   });
 })();
 </script>
-<a aria-label="Need help? Contact on WhatsApp" class="btn btn-wa" href="https://wa.me/9779705985657?text=Hi%20SastoSubs%20Nepal%2C%20I%20have%20a%20question%20about%20a%20subscription." rel="noopener" target="_blank">
+<a aria-label="Chat on WhatsApp" class="btn btn-wa" href="https://wa.me/9779705985657?text=Hi%20SastoSubs%20Nepal%2C%20I%20have%20a%20question%20about%20a%20product." rel="noopener" target="_blank">
 <svg aria-hidden="true" fill="currentColor" height="16" viewbox="0 0 24 24" width="16"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29"></path></svg>
-<span class="wa-short">Need help?</span><span class="wa-full">Need help? Contact on WhatsApp</span>
+<span class="wa-short">WhatsApp</span><span class="wa-full">Chat on WhatsApp</span>
 </a>
 </div>
 </header>
@@ -919,11 +920,14 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
 <!-- STORE -->
 <section aria-labelledby="store-h" class="block" id="store" style="padding-top:22px">
 <div class="wrap">
-<div class="sec-head" style="margin-bottom:14px">
-<h2 class="sec-title" id="store-h">All products</h2>
-<p>Open a product for details or choose a plan to order.</p>
+<h2 class="store-sr" id="store-h">Browse products</h2>
+<div class="store-tools" id="games">
+<div class="store-switch" role="group" aria-label="Shop by section">
+<button type="button" data-section="subscriptions" aria-pressed="true" aria-controls="grid">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></svg>Subscriptions</button>
+<button type="button" data-section="games" aria-pressed="false" aria-controls="grid">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h10q3 0 4 5l1 6q0 4-4 2l-3-3H9l-3 3q-4 2-4-2l1-6q1-5 4-5Z"/><path d="M6 11h4M8 9v4M16 12h.1M18 10h.1"/></svg>Games</button>
 </div>
-<div class="store-tools">
 <label class="search">
 <svg aria-hidden="true" class="s-icon" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg>
 <input aria-label="Search products" autocomplete="off" enterkeyhint="search" id="search" placeholder="Search Netflix, ChatGPT, Canva…" type="search"/>
@@ -1047,7 +1051,7 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
 </div>
 <nav aria-label="Store links" class="foot-links">
 <b>Store</b>
-<a href="#store">All products</a>
+<a href="#store">Subscriptions</a> <a href="#games">Games</a>
 <a href="/cheapest-subscriptions-in-nepal/">Cheapest subscriptions in Nepal</a>
 <a href="/about/">About SastoSubs Nepal</a>
 <a href="/blog/">Blog — subscription price guides</a>
@@ -1066,10 +1070,7 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
 <p class="fineprint" style="margin-top:10px">© 2026 SastoSubs Nepal · DigiNepalNP — All rights reserved.</p>
 </div>
 </footer>
-<a aria-label="Chat with SastoSubs Nepal on WhatsApp" class="wa-float" href="https://wa.me/9779705985657?text=Hi%20SastoSubs%20Nepal%2C%20I%20want%20to%20order%20a%20subscription." rel="noopener" target="_blank">
-<svg aria-hidden="true" fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29"></path></svg>
-  Chat / Order on WhatsApp
-</a>
+
 <!-- VARIETY CHOOSER: opens from Buy Now on multi-variety products.
      Step 1: the customer SELECTS a variety (radio-style rows).
      Step 2: the Buy Now button at the sheet bottom — labelled with the
@@ -1577,7 +1578,18 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
       ]}
   ];
 
-  var CATS = ["All","Streaming","AI Tools","Design & Media","Cloud & Office","Education","Gaming","Gift Cards","Social"];
+  var sections = {
+    subscriptions: ["All","Streaming","AI Tools","Design & Media","Cloud & Office","Education","Gift Cards","Social"],
+    games: ["All","Top-ups","Games & passes","Gift Cards"]
+  };
+  var gameCards = new Set(["steamgiftcard","psngiftcard","xboxgiftcard","robloxgiftcard","razergold","nintendogiftcard"]);
+  function isGame(p){ return p.cat === "Gaming" || gameCards.has(p.id); }
+  function category(p){
+    if (p.cat !== "Gaming") return p.cat;
+    return p.id === "minecraft" || p.id === "xboxgamepass" ? "Games & passes" : "Top-ups";
+  }
+  var section, inventory;
+  var sectionButtons = document.querySelectorAll(".store-switch button");
   var activeCat = "All";
   var query = "";
 
@@ -1821,12 +1833,41 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
     render();
   }
 
-  CATS.forEach(function(c){
-    var b = document.createElement("button");
-    b.type = "button"; b.className = "chip"; b.textContent = c;
-    b.setAttribute("aria-pressed", c==="All" ? "true" : "false");
-    b.addEventListener("click", function(){ setCat(c); });
-    chipsEl.appendChild(b);
+  function selectSection(next){
+    section = next;
+    var games = section === "games";
+    inventory = PRODUCTS.filter(function(p){ return isGame(p) === games; });
+    sectionButtons.forEach(function(btn){
+      btn.setAttribute("aria-pressed", String(btn.dataset.section === section));
+    });
+    searchEl.placeholder = games ? "Search PUBG, Free Fire, Steam…" : "Search Netflix, ChatGPT, Canva…";
+    searchEl.value = query = "";
+    clearEl.classList.remove("show");
+    activeCat = "All";
+    chipsEl.replaceChildren();
+    sections[section].forEach(function(c){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.textContent = c;
+      b.setAttribute("aria-pressed", String(c === "All"));
+      b.addEventListener("click", function(){ setCat(c); });
+      chipsEl.appendChild(b);
+    });
+    chipsEl.scrollLeft = 0;
+    render();
+  }
+  function switchTo(next){
+    history.pushState(null, "", next === "games" ? "#games" : "#store");
+    selectSection(next);
+    document.getElementById("store").scrollIntoView();
+  }
+  sectionButtons.forEach(function(btn){
+    btn.addEventListener("click",function(){ if(section !== btn.dataset.section) switchTo(btn.dataset.section); });
+  });
+  window.addEventListener("hashchange",function(){
+    if(location.hash === "#games" || location.hash === "#store" || !location.hash){
+      var next = location.hash === "#games" ? "games" : "subscriptions";
+      if(section !== next) selectSection(next);
+    }
   });
 
   searchEl.addEventListener("input", function(){
@@ -1844,8 +1885,8 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
     function render(){
     grid.innerHTML = "";
     var shown = 0;
-    PRODUCTS.forEach(function(p, idx){
-      if (activeCat !== "All" && p.cat !== activeCat) return;
+    inventory.forEach(function(p, idx){
+      if (activeCat !== "All" && category(p) !== activeCat) return;
       if (query && (p.name + " " + p.cat + " " + p.desc).toLowerCase().indexOf(query) === -1) return;
       shown++;
 
@@ -1949,18 +1990,33 @@ try { if (localStorage.getItem("ssTheme") === "dark") document.documentElement.d
     if (!shown){
       var e = document.createElement("div"); e.className = "empty";
       var eb = document.createElement("b"); eb.textContent = "No matches found";
-      var ep = document.createElement("p"); ep.textContent = "No product matches that search. Try another name — or ask us on WhatsApp; if it exists, we can probably get it.";
+      var ep = document.createElement("p"); ep.textContent = "Try a different name or switch between Subscriptions and Games.";
       var btn = document.createElement("button");
-      btn.type = "button"; btn.className = "btn btn-ghost"; btn.textContent = "Show all products";
-      btn.addEventListener("click", function(){
-        searchEl.value = ""; query = ""; clearEl.classList.remove("show"); setCat("All");
-      });
+      btn.type = "button"; btn.className = "btn btn-ghost"; btn.textContent = "Clear filters";
+
       e.appendChild(eb); e.appendChild(ep); e.appendChild(btn);
+      var otherMatches = query && PRODUCTS.some(function(p){
+        return isGame(p) !== (section === "games") &&
+          (p.name + " " + p.cat + " " + p.desc).toLowerCase().includes(query);
+      });
+      if (otherMatches){
+        var other = section === "games" ? "subscriptions" : "games";
+        ep.textContent = "We found matches in the other section.";
+        btn.textContent = other === "games" ? "View in Games" : "View in Subscriptions";
+        btn.addEventListener("click", function(){
+          var term = searchEl.value;
+          switchTo(other);
+          searchEl.value = term;
+          searchEl.dispatchEvent(new Event("input"));
+        });
+      } else {
+        btn.addEventListener("click", function(){ selectSection(section); });
+      }
       grid.appendChild(e);
     }
-    noteEl.innerHTML = "Showing <b>" + shown + "</b> of " + PRODUCTS.length + " products · Prices in NPR";
+    noteEl.innerHTML = "Showing <b>" + shown + "</b> of " + inventory.length + " products · Prices in NPR";
   }
-  render();
+  selectSection(location.hash === "#games" ? "games" : "subscriptions");
 
 
 })();

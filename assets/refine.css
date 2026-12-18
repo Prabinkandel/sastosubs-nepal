@@ -89,3 +89,30 @@ main .prod-hero .prod-price-big{letter-spacing:-.03em}
 [data-theme="dark"] .store-theme .sun{display:block}
 @media(max-width:480px){.topbar-in:has(.store-theme){gap:6px}.store-theme~.btn.btn-wa .wa-short{display:none}.store-theme~.btn.btn-wa{padding:9px;min-height:38px}}
 @media(min-width:900px) and (max-width:1050px){.store-theme~.btn.btn-wa .wa-full{display:none}.store-theme~.btn.btn-wa .wa-short{display:inline}}
+
+/* Persistent contact action in the header, clear of the catalog and plan sheet. */
+body .topbar .topbar-in a.btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#087953;color:white;border:0;border-radius:999px;min-width:40px;min-height:40px;box-shadow:0 2px 5px #064e351a}
+body .topbar .topbar-in a.btn-wa:hover{background:#056243}
+body .topbar .topbar-in a.btn-wa svg{width:21px;height:21px}
+.store-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#games{scroll-margin-top:calc(var(--header-h) + var(--ticker-h) + 4px)}
+.store-switch{display:flex;gap:4px;padding:4px;border-radius:16px;border:1px solid var(--line);background:var(--bg-2,#f3ede2);margin-bottom:12px}
+.store-switch button{display:flex;align-items:center;justify-content:center;gap:9px;flex:1;min-height:46px;cursor:pointer;border:0;border-radius:12px;font:inherit;font-size:16px;font-weight:800;color:var(--ink);background:transparent}
+.store-switch button[aria-pressed=true]{color:var(--bg);background:var(--ink);box-shadow:0 3px 7px #141b2e22}
+.store-switch button[aria-pressed=false]:hover{background:var(--card)}
+.store-switch svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;fill:none}
+@media(min-width:850px){
+ #games.store-tools{display:grid;grid-template-columns:minmax(390px,42%) 1fr;align-items:center;gap:12px 20px}
+ #games .store-switch,#games .chips,#games .search{margin:0}
+ #games .chips{grid-column:1/-1}
+}
+@media(max-width:849px){.store-switch button{font-size:14px;gap:6px;min-height:42px}.store-switch svg{width:19px;height:19px}}
+@media(max-width:380px){.store-switch button{padding:0 4px;font-size:13px}.no-ticker .topbar-in .brand-name{font-size:13px}.no-ticker .topbar-actions{gap:3px}}
+@media(max-width:355px){.no-ticker .brand-mark{display:none}}
+@media(min-width:375px) and (max-width:480px){.topbar-in .store-theme~.btn.btn-wa .wa-short{display:inline;font-size:12px}}
+@media(min-width:960px) and (max-width:1199px){.no-ticker .topbar .nav{display:none}.no-ticker .topbar .menu-toggle{display:grid}}
+@media(max-width:520px){
+  #games:has([data-section="games"][aria-pressed="true"]) .chips{gap:5px;mask-image:none}
+  #games:has([data-section="games"][aria-pressed="true"]) .chip{padding-inline:8px;font-size:12px;min-height:40px}
+}
+@media(max-height:520px){#games.store-tools{position:static}}
