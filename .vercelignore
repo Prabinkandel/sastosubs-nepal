@@ -1,0 +1,3 @@
+# Backup files must never deploy (kept locally, not deleted)
+*.bak*
+**/*.bak*
