@@ -1,48 +1,123 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 # Search Engines
 User-agent: Googlebot
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: Googlebot-Image
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: Bingbot
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 # AI Crawlers & Answer Engines
 User-agent: GPTBot
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: Claude-User
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: CCBot
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search/
+Disallow: /?s=
 
 Sitemap: https://sastosubsnepal.tech/sitemap.xml
