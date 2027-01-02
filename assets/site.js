@@ -109,7 +109,7 @@
     var bolt = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>';
     var msgs = [
       bolt + '<span><b>SUPER SALE</b> — Netflix 4K 1 Month · <b>Rs 340</b> (Private Profile)</span>',
-      bolt + '<span>Spotify Premium from <b>Rs 291</b> · 1M, 6M &amp; 1Y on your own email</span>',
+      bolt + '<span>Spotify Premium from <b>Rs 250</b> · 1M, 6M &amp; 1Y on your own email</span>',
       bolt + '<span>Prime Video 1 Month <b>Rs 96</b> · Save 68% in NPR</span>',
       bolt + '<span>ChatGPT Plus from <b>Rs 581</b> · No dollar card needed</span>',
       bolt + '<span>Pay with <b>eSewa, Khalti or Bank QR</b> · Activated in 10 minutes</span>'
